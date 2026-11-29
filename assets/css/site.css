@@ -701,6 +701,9 @@ a.src:hover { background: none; outline: 2px solid var(--mark); outline-offset: 
 .te__gui { max-width: 519px; margin-inline: auto; }
 /* its picture with the names of the parts: wider than the other pictures in a text, so the labels stay readable */
 .te__parts { max-width: none; }
+/* Tobo Cassette MTR: one input strip, tall and narrow, shown at the 60% panel size (198 + the frame); the picture of its parts at its own width (438 + the frame) */
+.tc__gui { max-width: 202px; margin-inline: auto; }
+.tc__parts { max-width: 442px; }
 /* a niconico player (the nico shortcode), 16:9 in the same 2px frame as the plug-in screen */
 .nico { max-width: 748px; margin: 24px auto; }
 .nico__player { display: block; box-sizing: border-box; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 2px solid var(--frame); background: var(--frame); }

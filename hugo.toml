@@ -93,6 +93,10 @@ timeZone = "Asia/Tokyo"
     icon = "toboexciter"
     url = "/toboexciter/"
   [[params.projects]]
+    name = "Tobo Cassette MTR"
+    icon = "tobocassettemtr"
+    url = "/tobocassettemtr/"
+  [[params.projects]]
     name = "チップチューンづくりのおすすめツール / Recommended Chiptune Tools"
     icon = "chiptune-tools"
     url = "/post/2026-chiptune-tools/"

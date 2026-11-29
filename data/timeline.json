@@ -25,6 +25,26 @@
     ]
   },
   {
+    "date": "2026-11-29",
+    "id": "20261129-8f33aa",
+    "kind": "other",
+    "ja": "1990年代の4トラック・カセットMTRの1入力ぶんを再現した無料のVST3プラグイン「Tobo Cassette MTR」を公開",
+    "en": "Released Tobo Cassette MTR, a free VST3 plugin that recreates one input of a 1990s four-track cassette recorder",
+    "source": "web",
+    "links": [
+      {
+        "source": "web",
+        "url": "/tobocassettemtr/",
+        "name": "Tobo Cassette MTR特設ページ",
+        "name_en": "Tobo Cassette MTR page"
+      },
+      {
+        "source": "web",
+        "url": "https://github.com/tobokegao/ToboCassetteMTR/releases/latest"
+      }
+    ]
+  },
+  {
     "date": "2026-11-21",
     "id": "20261121-e5a47f",
     "kind": "other",

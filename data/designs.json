@@ -1,5 +1,12 @@
 [
   {
+    "title": "Tobo Cassette MTR",
+    "kind": "plugin",
+    "date": "2026-11-29",
+    "image": "/img/designs/tobocassettemtr.webp",
+    "url": "/tobocassettemtr/"
+  },
+  {
     "title": "Tobo Exciter",
     "kind": "plugin",
     "date": "2026-11-21",

@@ -111,6 +111,13 @@ ICONS = {
     "toboexciter": dict(src=HAND / "toboexciter_grid.py", kind="swatch", size=24, hand_grid=True,
                         colors={"d": "#2c2d30", "p": "#f2b79a", "r": "#ff4a3a", "b": "#7fb2e8", "s": "#c8cacc"},
                         night_lit="prbs"),
+    # Tobo Cassette MTR: the input strip of its panel seen from above (knobs, switches, fader,
+    # the lit TAPE LEVEL meter, the red CAL readouts, BYPASS), drawn on the grid by
+    # icons-src/hand/tobocassettemtr_grid.py (2026-11-30); at night the meter and readouts light up
+    "tobocassettemtr": dict(src=HAND / "tobocassettemtr_grid.py", kind="swatch", size=24, hand_grid=True,
+                            colors={"d": "#2c2d30", "e": "#18191b", "g": "#b5b6b2", "m": "#ff7a3a",
+                                    "r": "#ff4a3a", "s": "#c8cacc"},
+                            night_lit="mr"),
 }
 
 WARM = "#ffcc00"   # the light is Tobokegao yellow: highlights and lit edges lean toward it
