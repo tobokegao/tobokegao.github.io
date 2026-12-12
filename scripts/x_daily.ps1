@@ -9,6 +9,12 @@ $env:PYTHONUTF8 = "1"
 # With ANTHROPIC_API_KEY set, Claude Code runs on the API key and bills it instead of the
 # Max plan (CLAUDE.md, decision 0045). Drop it for this run, whatever the machine has.
 Remove-Item Env:ANTHROPIC_API_KEY -ErrorAction SilentlyContinue
+# A long-lived sign-in from `claude setup-token`, kept outside the repo, for this run only.
+# Without the file, claude uses the normal sign-in, which can expire.
+$tokenFile = Join-Path $env:USERPROFILE ".claude-oauth-token"
+if (Test-Path $tokenFile) {
+  $env:CLAUDE_CODE_OAUTH_TOKEN = (Get-Content -Raw $tokenFile).Trim()
+}
 $day = Get-Date -Format "yyyy-MM-dd"
 $dir = Join-Path $root "work\x\daily"
 New-Item -ItemType Directory -Force -Path $dir | Out-Null
