@@ -6,6 +6,7 @@
 {{ if eq .File.ContentBaseName "toboimager" }}{{ $file = `C:\TBK\TOBOIMG\README.TXT` }}{{ end }}
 {{ if eq .File.ContentBaseName "toboexciter" }}{{ $file = `C:\TBK\TOBOEXC\README.TXT` }}{{ end }}
 {{ if eq .File.ContentBaseName "tobocassettemtr" }}{{ $file = `C:\TBK\TOBOMTR\README.TXT` }}{{ end }}
+{{ if eq .File.ContentBaseName "tobosampler" }}{{ $file = `C:\TBK\TOBOSMP\README.TXT` }}{{ end }}
 <article class="win win--doc" aria-labelledby="page-t">
   {{ partial "win.html" (dict "file" $file "id" "page-t-file") }}
   {{ if eq .File.ContentBaseName "about" }}
@@ -30,6 +31,10 @@
   {{ else if eq .File.ContentBaseName "tobocassettemtr" }}
   <div class="doc__art doc__art--rs">
     <img class="ti__gui tc__gui" src="{{ "img/tobocassettemtr/gui.webp" | relURL }}" srcset="{{ "img/tobocassettemtr/gui-full.webp" | relURL }} 2x" width="198" height="744" alt="" decoding="async">
+  </div>
+  {{ else if eq .File.ContentBaseName "tobosampler" }}
+  <div class="doc__art doc__art--rs">
+    <img class="ti__gui" src="{{ "img/tobosampler/gui.webp" | relURL }}" srcset="{{ "img/tobosampler/gui-full.webp" | relURL }} 1.5x" width="744" height="411" alt="" decoding="async">
   </div>
   {{ end }}
   <h1 class="doc__title" id="page-t">{{ partial "bi.html" (dict "ja" .Title "en" .Params.title_en) }}</h1>

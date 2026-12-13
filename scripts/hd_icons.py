@@ -118,6 +118,12 @@ ICONS = {
                             colors={"d": "#2c2d30", "e": "#18191b", "g": "#b5b6b2", "m": "#ff7a3a",
                                     "r": "#ff4a3a", "s": "#c8cacc"},
                             night_lit="mr"),
+    # TOBO SAMPLER: the waveform screen of its panel (the dotted waveform, the rule along the
+    # top, the S, L and R flags), drawn on the grid by icons-src/hand/tobosampler_grid.py
+    # (2026-12-13), in the panel's own colors; at night the waveform, the rule and the flags light up
+    "tobosampler": dict(src=HAND / "tobosampler_grid.py", kind="swatch", size=24, hand_grid=True,
+                        colors={"d": "#0d2233", "b": "#74beff", "s": "#b4c1cc", "w": "#ffffff"},
+                        night_lit="bsw"),
 }
 
 WARM = "#ffcc00"   # the light is Tobokegao yellow: highlights and lit edges lean toward it

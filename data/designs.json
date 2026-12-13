@@ -1,5 +1,12 @@
 [
   {
+    "title": "TOBO SAMPLER",
+    "kind": "plugin",
+    "date": "2026-12-06",
+    "image": "/img/designs/tobosampler.webp",
+    "url": "/tobosampler/"
+  },
+  {
     "title": "Tobo Cassette MTR",
     "kind": "plugin",
     "date": "2026-11-29",

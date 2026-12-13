@@ -97,6 +97,10 @@ timeZone = "Asia/Tokyo"
     icon = "tobocassettemtr"
     url = "/tobocassettemtr/"
   [[params.projects]]
+    name = "TOBO SAMPLER"
+    icon = "tobosampler"
+    url = "/tobosampler/"
+  [[params.projects]]
     name = "チップチューンづくりのおすすめツール / Recommended Chiptune Tools"
     icon = "chiptune-tools"
     url = "/post/2026-chiptune-tools/"

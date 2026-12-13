@@ -25,6 +25,26 @@
     ]
   },
   {
+    "date": "2026-12-06",
+    "id": "20261206-6ae17c",
+    "kind": "other",
+    "ja": "REAPERで音に合わせて映像も映せる、YTPMVと音MAD向けの無料サンプラー「TOBO SAMPLER」を公開",
+    "en": "Released TOBO SAMPLER, a free REAPER sampler for YTPMV and otoMAD that plays video along with the sound",
+    "source": "web",
+    "links": [
+      {
+        "source": "web",
+        "url": "/tobosampler/",
+        "name": "TOBO SAMPLER特設ページ",
+        "name_en": "TOBO SAMPLER page"
+      },
+      {
+        "source": "web",
+        "url": "https://github.com/tobokegao/ToboSampler/releases/latest"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "id": "20261129-8f33aa",
     "kind": "other",
