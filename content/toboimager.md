@@ -6,7 +6,7 @@ description_en: A free stereo imager that lets you adjust the width of each freq
 ---
 
 {{< lang ja >}}
-Tobo Imagerは、Windows用の無料のVST3エフェクトです。音を最大4つの帯域に分け、帯域ごとにステレオの広がりを決められます。モノラルの音を広げること（ステレオ化）もできます。広げた音をモノラルに足し合わせても、入力をモノラルにしたときと同じスペクトルになります。
+Tobo Imagerは、自分が作ったWindows用の無料のVST3エフェクトです。音を最大4つの帯域に分けて、帯域ごとにステレオの広がりを決められます。モノラルの音を広げる（ステレオ化する）こともできます。広げた音の左右を足し合わせてモノラルにしても、入力をモノラルにしたときと同じスペクトルになるようにしています。
 
 <p class="win__more win__more--center"><a class="btn" href="https://github.com/tobokegao/ToboImager/releases/latest">ダウンロード</a></p>
 

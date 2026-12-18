@@ -25,7 +25,7 @@
       {{- /* own posts only: the count leaves out retweets (other people's posts) */ -}}
       {{- with $t.n -}}
         {{- if $en }}{{ $desc = printf "Posts by Tobokegao on Twitter (now X) about \"%s\" (%d)." $t.title (int .) -}}
-        {{- else }}{{ $desc = printf "「%s」について、とぼけがおがTwitter（現X）に書いたポスト（%d件）。" $t.title (int .) }}{{ end -}}
+        {{- else }}{{ $desc = printf "「%s」について、とぼけがおがTwitter（現X）に書いたポストをまとめています（%d件）。" $t.title (int .) }}{{ end -}}
       {{- end -}}
       {{- with index hugo.Data.memo.summaries.summaries $t.title }}{{ $s := . -}}
         {{- $l := cond $en "en" "ja" -}}
@@ -42,8 +42,8 @@
       {{- $desc = printf "Posts by Tobokegao on Twitter (now X) in %s." $when -}}
       {{- if eq $view "rt" }}{{ $desc = printf "Posts retweeted by Tobokegao on Twitter (now X) in %s." $when }}{{ end -}}
     {{- else -}}
-      {{- $desc = printf "%s年%d月に、とぼけがおがTwitter（現X）に書いたポスト。" $y $mo -}}
-      {{- if eq $view "rt" }}{{ $desc = printf "%s年%d月に、とぼけがおがTwitter（現X）でリツイートしたポスト。" $y $mo }}{{ end -}}
+      {{- $desc = printf "%s年%d月に、とぼけがおがTwitter（現X）に書いたポストをまとめています。" $y $mo -}}
+      {{- if eq $view "rt" }}{{ $desc = printf "%s年%d月に、とぼけがおがTwitter（現X）でリツイートしたポストをまとめています。" $y $mo }}{{ end -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}

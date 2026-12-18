@@ -6,7 +6,7 @@ description_en: A free REAPER sampler for YTPMV and otoMAD that plays video alon
 ---
 
 {{< lang ja >}}
-TOBO SAMPLERは、REAPER用の無料のサンプラー（JSFX）です。おもにYTPMV向けに作りました。音MADにも使えます。音声ファイルか動画ファイルをドロップして鍵盤で鳴らすと、鳴らしている部分の映像がREAPERの動画ウィンドウに出ます。動画を使わなければ、普通のサンプラーとしても使えます。
+TOBO SAMPLERは、REAPER用の無料のサンプラー（JSFX）です。おもにYTPMV向けに作りましたが、音MADにも使えます。動画ファイルをドロップして鍵盤で鳴らすと、鳴らしている部分の映像がREAPERのビデオウィンドウに出ます。音声ファイルを入れれば、ふつうのサンプラーとしても使えます。
 
 <p class="win__more win__more--center"><a class="btn" href="https://github.com/tobokegao/ToboSampler/releases/latest">ダウンロード</a></p>
 
@@ -14,7 +14,7 @@ ReaPackからも入れられます（下の「入れかた」を見てくださ�
 {{< /lang >}}
 
 {{< lang en >}}
-TOBO SAMPLER is a free sampler (JSFX) for REAPER. I made it mainly for YTPMV, and it works for otoMAD too. Drop in an audio or video file and play it from the keyboard, and REAPER's Video window shows the part of the video that is playing. Without video, it works as a normal sampler.
+TOBO SAMPLER is a free sampler (JSFX) for REAPER. I made it mainly for YTPMV, and it works for otoMAD too. Drop in a video file and play it from the keyboard, and REAPER's Video window shows the part of the video that is playing. With an audio file, it works as a normal sampler.
 
 <p class="win__more win__more--center"><a class="btn" href="https://github.com/tobokegao/ToboSampler/releases/latest">Download</a></p>
 
@@ -42,7 +42,7 @@ You can also install it with ReaPack (see "Install" below).
 音声ファイルだけで使うなら、1と2は飛ばして構いません。
 
 1. アクションリストで`ToboSampler_sync_at_startup.lua`を1回実行する。動画の同期が有効になり、次からはREAPERの起動と一緒に自動で始まる
-2. 動画ウィンドウを右クリックし、「Performance tweaks (experimental)」>「Video cache」>「All media and video FX are not cached」を選ぶ。初期設定のままだと、再生中に映像が音より約1秒先に進む
+2. ビデオウィンドウを右クリックし、「Performance tweaks (experimental)」>「Video cache」>「All media and video FX are not cached」を選ぶ。初期設定のままだと、再生中に映像が音より約1秒先に進む
 3. トラックのFXに「JS: TOBO SAMPLER」を追加する
 4. 音声ファイルか動画ファイルを、プラグインのウィンドウにドロップする
 5. MIDIアイテムやMIDI鍵盤、画面の鍵盤で鳴らす

@@ -6,7 +6,7 @@ description_en: A free VST3 plugin that models a 1980s exciter pedal
 ---
 
 {{< lang ja >}}
-Tobo Exciter（TE-02）は、Windows用の無料のVST3エフェクトです。1980年代のエキサイターペダルを、実機の計測をもとに再現しています。弾いた音の上に、明るく刺さるような倍音が加わります。ノブを上げると、弾いた音とは別に、一定の音程でペダルが歌うように鳴ります。東京事変の「群青日和」のギターソロの音も出せます。
+Tobo Exciter（TE-02）は、自分が作ったWindows用の無料のVST3エフェクトです。実機を計測して、1980年代のエキサイターペダルを再現しました。弾いた音の上に、明るく刺さるような倍音が乗ります。ノブを上げていくと、弾いた音とは別に、ペダルが一定の音程で歌うように鳴りはじめます。東京事変の「群青日和」のギターソロの音も出せます。
 
 <p class="win__more win__more--center"><a class="btn" href="https://github.com/tobokegao/ToboExciter/releases/latest">ダウンロード</a></p>
 

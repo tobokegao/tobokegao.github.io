@@ -6,7 +6,7 @@ description_en: A free VST3 plugin that recreates one input of a 1990s four-trac
 ---
 
 {{< lang ja >}}
-Tobo Cassette MTRは、Windows用の無料のVST3エフェクトです。1990年代の4トラック・カセットMTRの1入力ぶんを再現します。マイクプリアンプとチャンネルフェーダー、3バンドEQ、MTRのノイズリダクション、そしてテープそのもの（ヒス・ハム・ワウフラッター）までを通します。軽く通せばカセットらしい温かみに、テープを強く押せば潰れたローファイの音になります。
+Tobo Cassette MTRは、自分が作ったWindows用の無料のVST3エフェクトです。1990年代の4トラック・カセットMTRの、1入力ぶんを再現しています。マイクプリアンプ、チャンネルフェーダー、3バンドEQ、MTRのノイズリダクションに加えて、テープそのもの（ヒス・ハム・ワウフラッター）まで入っています。軽く通せばカセットらしい温かみが出て、テープに入れる音を大きくすると潰れたローファイの音になります。
 
 <p class="win__more win__more--center"><a class="btn" href="https://github.com/tobokegao/ToboCassetteMTR/releases/latest">ダウンロード</a></p>
 
