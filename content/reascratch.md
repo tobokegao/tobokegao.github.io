@@ -6,7 +6,7 @@ description_en: A free kit for scratching audio and video in REAPER
 ---
 
 {{< lang ja >}}
-ReaScratchは、自分が作った無料のキット（JSFXとLuaスクリプト）です。REAPERが、音と映像の2デッキのスクラッチ環境になります。DJコントローラーのジョグを回すと、音の高さを保ったままスクラッチでき、REAPERのビデオウィンドウの映像もコマ単位でついてきます。
+ReaScratchは、自分が作った無料のキット（JSFXとLuaスクリプト）です。REAPERが、音と映像の2デッキのスクラッチ環境になります。DJコントローラーのジョグを回すと、音の高さを保ったままスクラッチできます。REAPERのビデオウィンドウの映像も、コマ単位でついてきます。
 
 <p class="win__more win__more--center"><a class="btn" href="https://github.com/tobokegao/ReaScratch/releases/latest">ダウンロード</a></p>
 
