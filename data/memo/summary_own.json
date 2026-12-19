@@ -1,6 +1,6 @@
 {
  "Chiptune": {
-  "ja": "チップチューンは、1970年代末から1980年代初めのゲーム機やパソコンに積まれた音源チップで鳴らしたり、その音をまねたりした電子音楽のスタイル。チップの少ない音数や単純な波形といった制約が、そのまま音の特徴になっている。",
+  "ja": "チップチューンは、1970年代末から1980年代初めのゲーム機やパソコンに積まれた音源チップで鳴らしたり、その音をまねたりした電子音楽のスタイルです。チップの少ない音数や単純な波形といった制約が、そのまま音の特徴になっています。",
   "en": "Chiptune is a style of lo-fi electronic music made with, or modelled on, the sound chips of the first video game consoles and home computers of the late 1970s and early 1980s. Its distinctive sound comes from the limitations of those chips.",
   "url": "https://academic.oup.com/book/6699",
   "ref": {
@@ -9,7 +9,7 @@
   }
  },
  "EDM": {
-  "ja": "エレクトロニック・ダンス・ミュージック（EDM）は、1980年代半ばから広がった、踊るための電子音楽のいろいろなスタイルをまとめた呼び名。ハウス、テクノ、ドラムンベース、ダブステップ、トランスなどを含み、クラブでDJがほかの曲とつないでかけることを前提に作られる。",
+  "ja": "エレクトロニック・ダンス・ミュージック（EDM）は、1980年代半ばから広がった、踊るための電子音楽のいろいろなスタイルをまとめた呼び名です。ハウス、テクノ、ドラムンベース、ダブステップ、トランスなどを含み、クラブでDJがほかの曲とつないでかけることを前提に作られます。",
   "en": "Electronic dance music (EDM) is an umbrella term for various styles of electronic music for dancing that spread from the mid-1980s, among them house, techno, drum and bass, dubstep, and trance. It is made mainly to be played in clubs by DJs, mixed with other tracks.",
   "url": "https://www.britannica.com/art/electronic-dance-music",
   "ref": {
@@ -18,7 +18,7 @@
   }
  },
  "Footwork": {
-  "ja": "フットワークは、シカゴのダンスの場から生まれた、テンポ160前後のとても速く、細かく刻まれた抽象的なダンス音楽。ジューク（ゲットー・ハウス）から育ち、2010年にPlanet Muのコンピ『Bangs & Works』が出るまでは、ほとんどシカゴの中だけで聞かれていた。",
+  "ja": "フットワークは、シカゴのダンスの場から生まれた、テンポ160前後のとても速く細かく刻まれた抽象的なダンス音楽です。ジューク（ゲットー・ハウス）から育ち、2010年にPlanet Muのコンピ『Bangs & Works』が出るまでは、ほとんどシカゴの中だけで聞かれていました。",
   "en": "Footwork is very fast, abstract and hyper-rhythmic dance music of around 160 BPM that grew out of Chicago's dance scene and juke (ghetto house). Until Planet Mu's 2010 compilation Bangs & Works, it was heard almost exclusively within Chicago.",
   "url": "https://planet.mu/?p=1090",
   "ref": {
@@ -27,7 +27,7 @@
   }
  },
  "Liquid Drum & Bass": {
-  "ja": "リキッド・ドラムンベース（リキッド・ファンク）は、ジャズやソウルの色が濃い、なめらかに流れるドラムンベース。1990年代末から2000年代初めに広まり、DJのFabioがラジオ番組で、こうした曲をかけるコーナーを「リキッド・ファンク」と呼んだのが名前の始まりとされる。",
+  "ja": "リキッド・ドラムンベース（リキッド・ファンク）は、ジャズやソウルの色が濃い、なめらかに流れるドラムンベースです。1990年代末から2000年代初めに広まりました。DJのFabioがラジオ番組で、こうした曲をかけるコーナーを「リキッド・ファンク」と呼んだのが名前の始まりとされています。",
   "en": "Liquid drum and bass (liquid funk) is a smooth, flowing style of drum and bass with a strong jazz and soul feel. It spread in the late 1990s and early 2000s, and its name is said to come from DJ Fabio, who called a segment of his radio show featuring such tracks \"liquid funk\".",
   "url": "https://ukf.com/read/in-conversation-with-fabio/",
   "ref": {
@@ -36,7 +36,7 @@
   }
  },
  "Singeli": {
-  "ja": "シンゲリは、タンザニアのダルエスサラームの路上パーティーから広まった、1分間に180〜300拍ほどのとても速いダンス音楽。ザラモ人のリズムや、カシオの電子楽器を使うムチリク、ターラブなどを元にしている。2017年にNyege Nyege Tapesのコンピ『Sounds of Sisso』が出て、国外にも知られるようになった。",
+  "ja": "シンゲリは、タンザニアのダルエスサラームの路上パーティーから広まった、1分間に180〜300拍ほどのとても速いダンス音楽です。ザラモ人のリズムや、カシオの電子楽器を使うムチリク、ターラブなどを元にしています。2017年にNyege Nyege Tapesのコンピ『Sounds of Sisso』が出て、国外にも知られるようになりました。",
   "en": "Singeli is very fast dance music, at around 180–300 BPM, that spread from street parties in Dar es Salaam, Tanzania. It draws on Zaramo rhythms, mchiriku (played on Casio keyboards) and taarab, and became known abroad with Nyege Nyege Tapes' 2017 compilation Sounds of Sisso.",
   "url": "https://pan-african-music.com/en/singeli-the-future-sound-of-tanzania/",
   "ref": {
@@ -45,7 +45,7 @@
   }
  },
  "Pure MIDI": {
-  "ja": "Pure MIDIは、MIDI音源の内蔵エフェクトを切り、外のエフェクトもかけない素の音で作る音楽。ベロシティで音色の変わらないPCM音源のような響きが特徴で、実機のGM音源でもソフト音源でもよく、Windowsに入っているMSGSがいちばんよく使われる。ジャンルというより、決まりを決めて作る「縛り作曲」に近い。MLTEKや石引勲の音楽を元に、とぼけがおが名付けた。",
+  "ja": "Pure MIDIは、MIDI音源の内蔵エフェクトを切り、外のエフェクトもかけない素の音で作る音楽です。ベロシティで音色の変わらないPCM音源のような響きが特徴です。実機のGM音源でもソフト音源でもよく、Windowsに入っているMSGSがいちばんよく使われます。ジャンルというより、ルールを決めて作る「縛り作曲」に近いものです。MLTEKや石引勲の音楽を元に、とぼけがおが名付けました。",
   "en": "Pure MIDI is music made with the raw sound of MIDI sound modules, with their built-in effects turned off and no outside effects added. It sounds like PCM tones that do not change with velocity; real GM modules and software instruments are both fine, and the MSGS synth built into Windows is the most used. It is closer to composing under a set of rules than to a genre. Tobokegao named it after the music of MLTEK and Isao Ishibiki.",
   "url": "https://x.com/to6okegao/status/1962335108960252381",
   "ref": {
@@ -54,7 +54,7 @@
   }
  },
  "ジャスコテック": {
-  "ja": "ジャスコテックは、スーパー「ジャスコ」の店内BGMを源流とする音楽。どこでも耳にする店内BGMの、昔の商品や時代を思い出させる響きを楽しむもので、名前は2012年ごろから定着したとされる。2014年には、この名を冠したイベント「Tokyo Jusco Night」が始まった。",
+  "ja": "ジャスコテックは、スーパー「ジャスコ」の店内BGMを源流とする音楽です。どこでも耳にする店内BGMの、昔の商品や時代を思い出させる響きを楽しむもので、名前は2012年ごろから定着したとされています。2014年には、この名を冠したイベント「Tokyo Jusco Night」が始まりました。",
   "en": "Jusco-tech is music rooted in the in-store background music of Jusco supermarkets. Listeners enjoy the way this familiar background music recalls past products and eras; the name is said to have taken hold around 2012, and the event Tokyo Jusco Night, named after it, began in 2014.",
   "url": "https://note.com/aka_obi/n/nf00fc62cb517",
   "ref": {
@@ -63,7 +63,7 @@
   }
  },
  "Botanica": {
-  "ja": "Botanicaは、電子音楽に温かいアコースティックの音を重ねた音楽。身の回りの音の録音、何層もの音の重なり、音を細かく刻んで散らすグラニュラー処理、わざと荒らした音が特徴。名前はSpliceのサンプルパック「Resonance Botanica」から来たとされ、2024年ごろからSNSで見かけるようになった。作り手の一人は、ジャンルというより雰囲気だと話している。",
+  "ja": "Botanicaは、電子音楽に温かいアコースティックの音を重ねた音楽です。身の回りの音の録音、何層もの音の重なり、音を細かく刻んで散らすグラニュラー処理、わざと荒らした音が特徴です。名前はSpliceのサンプルパック「Resonance Botanica」から来たとされ、2024年ごろからSNSで見かけるようになりました。作り手の一人は、ジャンルというより雰囲気だと話しています。",
   "en": "Botanica is electronic music layered with warm acoustic sounds, marked by recordings of everyday sounds, many stacked layers, granular processing and deliberately roughened textures. The name is said to come from the Splice sample pack \"Resonance Botanica\", and it began to appear on social media around 2024. One of its makers says it is more a mood than a genre.",
   "url": "https://note.com/gloveity/n/n065dbb7a730e",
   "ref": {
@@ -72,7 +72,7 @@
   }
  },
  "#jesusclub": {
-  "ja": "#jesusclubは、キックを7つ打つせわしないリズム（「七つ打ち」）が特徴の、ジャージー・クラブなどを元にしたダンス音楽。music fmとAbareflailの企画から生まれた「架空のジャンル」とされ、2024年11月末にハッシュタグが使われ始め、2025年にはコンピも出た。",
+  "ja": "#jesusclubは、キックを7つ打つせわしないリズム（「七つ打ち」）が特徴の、ジャージー・クラブなどを元にしたダンス音楽です。music fmとAbareflailの企画から生まれた「架空のジャンル」とされています。2024年11月末にハッシュタグが使われ始め、2025年にはコンピも出ました。",
   "en": "#jesusclub is dance music built on Jersey club and similar styles, marked by a busy rhythm of seven kicks in a row. It is said to have begun as a \"fictional genre\" from a project by music fm and Abareflail; the hashtag came into use at the end of November 2024, and compilations followed in 2025.",
   "url": "https://note.com/dtm_nmpass/n/n624024607869",
   "ref": {
@@ -81,7 +81,7 @@
   }
  },
  "GORGE": {
-  "ja": "ゴルジェは、福岡出身のhanaliが2012年に始めた、タム（太鼓）を必ず使う音楽。登山や岩のイメージをまとい、「タムを使え、ゴルジェと呼べ、アートと呼ぶな」という決まりのもとで、誰でも参加して手を加えられる、オープンソースのようなジャンルとして広まった。",
+  "ja": "ゴルジェは、福岡出身のhanaliが2012年に始めた、タム（太鼓）を必ず使う音楽です。登山や岩のイメージをまとい、「タムを使え、ゴルジェと呼べ、アートと呼ぶな」という決まりのもとで、誰でも参加して手を加えられるオープンソースのようなジャンルとして広まりました。",
   "en": "Gorge is music that always uses toms, started in 2012 by hanali from Fukuoka. Wrapped in images of mountain climbing and rock, it spread as an open-source-like genre that anyone can join and change, under the rule \"Use toms. Call it Gorge. Don't call it art.\"",
   "url": "https://daily.bandcamp.com/lists/gorge-music-feature",
   "ref": {
@@ -90,7 +90,7 @@
   }
  },
  "現代音楽": {
-  "ja": "現代音楽は、西洋のクラシック音楽のうち、広い意味では20世紀以降、狭い意味では第二次世界大戦後の音楽を指す言葉。無調や十二音技法、新古典主義などから始まり、戦後はセリー音楽、ミュージック・コンクレート、電子音楽、偶然性の音楽、ミニマル・ミュージックなどへ広がった。",
+  "ja": "現代音楽は、西洋のクラシック音楽のうち、広い意味では20世紀以降、狭い意味では第二次世界大戦後の音楽を指す言葉です。無調や十二音技法、新古典主義などから始まり、戦後はセリー音楽、ミュージック・コンクレート、電子音楽、偶然性の音楽、ミニマル・ミュージックなどへ広がりました。",
   "en": "Contemporary classical music (gendai ongaku) broadly refers to Western art music from the 20th century onward, or more narrowly to works created after the Second World War. Beginning with atonality, twelve-tone technique, and neoclassicism, it branched out after the war into serialism, musique concrète, electronic music, chance music, and minimalism.",
   "url": "https://kotobank.jp/word/%E7%8F%BE%E4%BB%A3%E9%9F%B3%E6%A5%BD-61144",
   "ref": {
@@ -99,7 +99,7 @@
   }
  },
  "Swing": {
-  "ja": "スウィングは、ジャズの前へぐっと進むようなリズム感を指す言葉であり、1930年代半ばから1940年代半ばの「スウィングの時代」にビッグバンドによって大流行したスタイルの名前でもあります。",
+  "ja": "スウィングは、ジャズの、前へぐっと進むようなリズム感を指す言葉です。1930年代半ばから1940年代半ばの「スウィングの時代」にビッグバンドによって大流行した、スタイルの名前でもあります。",
   "en": "Swing refers both to the forward-driving rhythmic feel of jazz and to the big-band style that flourished during the “swing era” of the mid-1930s to mid-1940s.",
   "url": "https://www.britannica.com/art/swing-music",
   "ref": {
@@ -108,7 +108,7 @@
   }
  },
  "Atmospheric Drum & Bass": {
-  "ja": "ジャングルのなかの穏やかな流れで、ゆったりした和音や弦の音をブレイクビーツに重ねる。1990年代前半のロンドンで、LTJ BukemとレーベルGood Lookingのまわりから広まった。",
+  "ja": "ジャングルのなかの穏やかな流れで、ゆったりした和音や弦の音をブレイクビーツに重ねます。1990年代前半のロンドンで、LTJ BukemとレーベルGood Lookingのまわりから広まりました。",
   "en": "A mellower strand of jungle that lays soft chords and strings over breakbeats. It grew in early-1990s London around LTJ Bukem and his Good Looking label.",
   "url": "https://www.thevinylfactory.com/features/an-introduction-to-ltj-bukem-in-10-records",
   "ref": {
@@ -117,7 +117,7 @@
   }
  },
  "Braindance": {
-  "ja": "1991年にAphex TwinとGrant Wilson-Claridgeが始めたレーベルRephlexが、自分たちの型にはまらない音楽を呼ぶために作った名前。レーベルは、あらゆるジャンルのいちばんよいところを含むものと定めている。",
+  "ja": "1991年にAphex TwinとGrant Wilson-Claridgeが始めたレーベルRephlexが、型にはまらない自分たちの音楽を呼ぶために作った名前です。レーベルは、あらゆるジャンルのいちばんよいところを含むものと定めています。",
   "en": "A name coined by Rephlex, the label Aphex Twin and Grant Wilson-Claridge founded in 1991, for their hard-to-categorise output. The label defined it as the genre that takes in the best parts of every genre.",
   "url": "https://www.huckmag.com/article/five-things-didnt-know-aphex-twin",
   "ref": {
@@ -126,7 +126,7 @@
   }
  },
  "Brostep": {
-  "ja": "ダブステップの低音を、中音域の荒く歪んだ音に移した派手なスタイル。2010年ごろ、RuskoのアルバムやSkrillexの「Scary Monsters and Nice Sprites」で広まった。",
+  "ja": "ダブステップの主役を低音から、中音域の荒く歪んだ音へ移した派手なスタイルです。2010年ごろ、RuskoのアルバムやSkrillexの「Scary Monsters and Nice Sprites」で広まりました。",
   "en": "A loud style of dubstep that moved the bass up into a harsh, distorted midrange. It took off around 2010 with Rusko's album and Skrillex's Scary Monsters and Nice Sprites.",
   "url": "https://www.dazeddigital.com/music/article/64343/1/what-is-brostep-five-key-tracks-skrillex-fred-again-dubstep",
   "ref": {
@@ -135,7 +135,7 @@
   }
  },
  "Chicago Jazz": {
-  "ja": "1920年代、ニューオーリンズからシカゴへ来た黒人の演奏家に学んだ、シカゴの若い白人たちが始めたジャズ。広い意味では、同じころシカゴで活動した黒人のジャズも含む。",
+  "ja": "1920年代、ニューオーリンズからシカゴへ来た黒人の演奏家に学んだ、シカゴの若い白人たちが始めたジャズです。広い意味では、同じころシカゴで活動した黒人のジャズも含みます。",
   "en": "Jazz started in 1920s Chicago by young white players who learned from Black musicians who had come up from New Orleans. In a wider sense it also covers Black jazz played in Chicago at the time.",
   "url": "https://kotobank.jp/word/%E3%82%B7%E3%82%AB%E3%82%B4%E3%82%B8%E3%83%A3%E3%82%BA",
   "ref": {
@@ -144,7 +144,7 @@
   }
  },
  "Colour Bass": {
-  "ja": "ダブステップの重さと攻撃性に、旋律と明るい響きを合わせたベースミュージック。2016年ごろ、イギリスのChimeが自分の音楽を呼ぶために作った名前で、レーベルRushdownの仲間に広まった。",
+  "ja": "ダブステップの重さと攻撃性に、旋律と明るい響きを合わせたベースミュージックです。2016年ごろ、イギリスのChimeが自分の音楽を呼ぶために作った名前で、レーベルRushdownの仲間に広まりました。",
   "en": "Bass music that pairs dubstep's weight and aggression with melody and bright harmony. Chime coined the name around 2016 for their own music, and it spread through the Rushdown label's artists.",
   "url": "https://chimetunes.net/faq",
   "ref": {
@@ -153,7 +153,7 @@
   }
  },
  "Dungeon Rap": {
-  "ja": "Memphis Rapのドラムに、ブラックメタルから生まれたダンジョンシンセの音を重ねたヒップホップ。ロシア語圏のプロデューサーたちから始まり、DJ Sacredらが先駆けとされる。",
+  "ja": "Memphis Rapのドラムに、ブラックメタルから生まれたダンジョンシンセの音を重ねたヒップホップです。ロシア語圏のプロデューサーたちから始まり、DJ Sacredらが先駆けとされています。",
   "en": "Hip hop that puts Memphis rap drums under samples of dungeon synth, the fantasy-tinged offshoot of black metal. It began among Russian-speaking producers, with DJ Sacred among its pioneers.",
   "url": "https://swampdiggers.com/DJ-Naxxramas-interview-547",
   "ref": {
@@ -162,7 +162,7 @@
   }
  },
  "Extratone": {
-  "ja": "1分間に1000拍を超えるほど速く、キックが拍ではなく音程のあるうなりに聞こえる、いちばん速いエレクトロニック・ミュージック。スピードコアから生まれ、1990年代末にベルギーのDJ Einrichが形を作ったとされる。",
+  "ja": "1分間に1000拍を超えるほど速く、キックが拍ではなく音程のあるうなりに聞こえる、いちばん速いエレクトロニック・ミュージックです。スピードコアから生まれ、1990年代末にベルギーのDJ Einrichが形を作ったとされています。",
   "en": "The fastest electronic music, at 1,000 BPM or more, where the kicks blur into a pitched buzz rather than beats. It grew out of speedcore, and the Belgian DJ Einrich is credited with shaping it in the late 1990s.",
   "url": "https://daily.bandcamp.com/features/an-introduction-to-extratone-the-worlds-fastest-music-genre",
   "ref": {
@@ -171,7 +171,7 @@
   }
  },
  "Future Funk": {
-  "ja": "主に1970年代のディスコやソウルのサンプルで作る、踊れるヴェイパーウェイヴの分かれ。快楽的で、未来より過去を懐かしむ。Saint Pepsi「Hit Vibes」（2013年）などが代表作。",
+  "ja": "主に1970年代のディスコやソウルのサンプルで作る、ヴェイパーウェイヴから分かれた踊れるスタイルです。快楽的で、未来を描くより過去を懐かしむ音です。Saint Pepsi「Hit Vibes」（2013年）などが代表作です。",
   "en": "A danceable offshoot of vaporwave built mostly from 1970s disco and soul samples, hedonistic and looking back rather than forward. Saint Pepsi's Hit Vibes (2013) is a key record.",
   "url": "https://daily.bandcamp.com/lists/vaporwave-genres-list",
   "ref": {
@@ -180,7 +180,7 @@
   }
  },
  "Hard House": {
-  "ja": "1990年代前半のロンドンのクラブTradeから生まれた、速く激しいハウス。レジデントDJのTony De Vitが音の形を作り、「ゴッドファーザー」と呼ばれた。",
+  "ja": "1990年代前半のロンドンのクラブTradeから生まれた、速く激しいハウスです。レジデントDJのTony De Vitが音の形を作り、「ゴッドファーザー」と呼ばれました。",
   "en": "A fast, hard style of house born at the London club Trade in the early 1990s. Its resident Tony De Vit shaped the sound and became known as its godfather.",
   "url": "https://djmag.com/features/dont-ever-stop-tony-de-vit-trade-and-infinite-energy-hard-house",
   "ref": {
@@ -189,7 +189,7 @@
   }
  },
  "Hard Trance": {
-  "ja": "ドイツで生まれた、速く硬いトランス。1992年にフランクフルトのレーベルHarthouseから出たHardfloor「Hardtrance Acperience」が最初のヒットとされ、1990年代半ばから後半によく聴かれた。",
+  "ja": "ドイツで生まれた、速く硬いトランスです。1992年にフランクフルトのレーベルHarthouseから出たHardfloor「Hardtrance Acperience」が最初のヒットとされ、1990年代半ばから後半によく聴かれました。",
   "en": "A harder, faster trance from Germany. Hardfloor's \"Hardtrance Acperience\" (1992) on the Frankfurt label Harthouse is usually named as its first hit, and the style peaked in the mid-to-late 1990s.",
   "url": "https://insomniac.com/magazine/10-trance-subgenres-you-need-to-know",
   "ref": {
@@ -198,7 +198,7 @@
   }
  },
  "Hyperflip": {
-  "ja": "ポップスなどの曲を速めて音程を上げ、ブレイクビーツやJersey Clubのリズムに乗せる、せわしないマッシュアップ。2020年代はじめにJane Removerが始めたdariacoreの別名で、日本ではレーベルLost Frog Productionsを中心にこの名前で広まった。",
+  "ja": "ポップスなどの曲を速めて音程を上げ、ブレイクビーツやJersey Clubのリズムに乗せるせわしないマッシュアップです。2020年代はじめにJane Removerが始めたdariacoreの別名で、日本ではレーベルLost Frog Productionsを中心にこの名前で広まりました。",
   "en": "Frantic mashup music that speeds up and pitches up pop songs and other samples over breakbeats and Jersey club rhythms. It is another name for dariacore, started by Jane Remover in the early 2020s, and spread in Japan under this name around the netlabel Lost Frog Productions.",
   "url": "https://pitchfork.com/thepitch/remember-jane-removers-mashup-genre-dariacore-its-blowing-up-in-japan-now",
   "ref": {
@@ -207,7 +207,7 @@
   }
  },
  "Kawaii Future Bass": {
-  "ja": "フューチャーベースの忙しい音に、ベルや木琴などのきらきらした音を重ねる、日本の「かわいい」エレクトロニック・ミュージック。Snail's House、Yunomi、YUC'eが代表とされ、かわいらしい雰囲気に反して重い低音や速いビートも多い。",
+  "ja": "フューチャーベースの忙しい音に、ベルや木琴などのきらきらした音を重ねる、日本の「かわいい」エレクトロニック・ミュージックです。Snail's House、Yunomi、YUC'eが代表とされ、かわいらしい雰囲気に反して重い低音や速いビートも多く使われます。",
   "en": "Japanese \"kawaii\" electronic music that adds bells, xylophones and other sparkles to busy future bass. Snail's House, Yunomi and YUC'e are its best-known names, and despite the cute surface it often uses heavy drops and fast beats.",
   "url": "https://daily.bandcamp.com/kawaii-japanese-electronic-feature",
   "ref": {
@@ -216,7 +216,7 @@
   }
  },
  "Modern Jazz": {
-  "ja": "1940年代、スウィングに行き詰まりを感じたCharlie ParkerやDizzy Gillespieらが、リズムや旋律、和音を新しくしたビバップから始まるジャズの総称。踊るための伴奏から、聴くための音楽へ変えた。",
+  "ja": "1940年代、スウィングに行き詰まりを感じたCharlie ParkerやDizzy Gillespieらが、リズムや旋律、和音を新しくしたビバップから始まるジャズの総称です。ジャズを、踊るための伴奏から聴くための音楽へ変えました。",
   "en": "The umbrella name for jazz from 1940s bebop onward, when Charlie Parker, Dizzy Gillespie and others reworked rhythm, melody and harmony after swing had grown stale. It turned jazz from dance accompaniment into music for listening.",
   "url": "https://kotobank.jp/word/%E3%83%A2%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BA",
   "ref": {
@@ -225,7 +225,7 @@
   }
  },
  "Neurofunk": {
-  "ja": "1990年代末、ハードで暗いテックステップから分かれたドラムンベース。暗さにファンクの感触を合わせた、Ed Rush & OpticalのレーベルVirusの音が型になった。",
+  "ja": "1990年代末、ハードで暗いテックステップから分かれたドラムンベースです。暗さにファンクの感触を合わせた、Ed Rush & OpticalのレーベルVirusの音が型になりました。",
   "en": "A drum and bass style that branched off from hard, dark techstep in the late 1990s. The template was the early sound of Ed Rush & Optical's label Virus, which paired darkness with a funk feel.",
   "url": "https://abasschronicle.co.uk/history-sessions-rise-of-the-machines/",
   "ref": {
@@ -234,7 +234,7 @@
   }
  },
  "New Orleans Jazz": {
-  "ja": "20世紀初めから1920年代にかけて、ニューオーリンズのクレオールや黒人の演奏家が生んだ、いちばん早い時期のジャズ。ブラスバンドがもとで、何人もが同時に即興で旋律を重ねる合奏が特徴とされる。",
+  "ja": "20世紀初めから1920年代にかけて、ニューオーリンズのクレオールや黒人の演奏家が生んだ、いちばん早い時期のジャズです。ブラスバンドがもとで、何人もが同時に即興で旋律を重ねる合奏が特徴とされています。",
   "en": "The earliest style of jazz, played by Creole and Black musicians in New Orleans from the early 1900s into the 1920s. It grew from brass bands and is known for collective improvisation, with several players varying the melody at once.",
   "url": "https://kotobank.jp/word/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%AA%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%BA%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%BA",
   "ref": {
@@ -243,7 +243,7 @@
   }
  },
  "Nightcore": {
-  "ja": "既にある曲を速め、音程を上げて作るリミックス。2000年代はじめ、ノルウェーの2人組が学校の課題でトランスの曲を速めたのが始まりで、のちにYouTubeでアニメの絵と組み合わせて広まった。",
+  "ja": "既にある曲を速め、音程を上げて作るリミックスです。2000年代はじめ、ノルウェーの2人組が学校の課題でトランスの曲を速めたのが始まりで、のちにYouTubeで、アニメの絵と組み合わせた動画として広まりました。",
   "en": "Remixes that speed up existing songs and raise their pitch. It began in the early 2000s when a Norwegian duo sped up trance tracks for a school project, and later spread on YouTube, often paired with anime art.",
   "url": "https://www.vice.com/en/article/nightcore-history-essay/",
   "ref": {
@@ -252,7 +252,7 @@
   }
  },
  "Progressive Jazz": {
-  "ja": "1940年代にStan Kentonが掲げた呼び名で、即興よりも凝った編曲と、大胆な金管の響きを前に出したビッグバンドのジャズ。広くモダンジャズ全体を指して使われることもある。",
+  "ja": "1940年代にStan Kentonが掲げた呼び名で、即興よりも凝った編曲と、大胆な金管の響きを前に出したビッグバンドのジャズです。広くモダンジャズ全体を指して使われることもあります。",
   "en": "A label Stan Kenton attached to his band's music in the 1940s, putting elaborate arrangements and bold brass voicings ahead of improvisation. Some also use it loosely for modern jazz in general.",
   "url": "https://www.britannica.com/biography/Stan-Kenton",
   "ref": {
@@ -261,7 +261,7 @@
   }
  },
  "Riddim": {
-  "ja": "低音のくり返しを中心にした、飾りの少ないダブステップ。2012〜2013年ごろのSubfiltronikらの曲が型とされ、早いころのダブステップの暗さを引き継いでいる。",
+  "ja": "低音のくり返しを中心にした、飾りの少ないダブステップです。2012〜2013年ごろのSubfiltronikらの曲が型とされ、早いころのダブステップの暗さを引き継いでいます。",
   "en": "A stripped-back dubstep built on repetitive bass loops. Tracks made around 2012–2013 by Subfiltronik and others are seen as its blueprint, carrying on the darkness of early dubstep.",
   "url": "https://ukf.com/read/infekts-guide-to-riddim/",
   "ref": {
@@ -270,7 +270,7 @@
   }
  },
  "Schranz": {
-  "ja": "ドイツのフランクフルトで生まれた、歪んで暗く硬いテクノ。DJのChris Liebingが自分のかける音を呼ぶために作った言葉で、ドイツ語としての意味はないと本人が語っている。",
+  "ja": "ドイツのフランクフルトで生まれた、歪んで暗く硬いテクノです。DJのChris Liebingが自分のかける音を呼ぶために作った言葉で、ドイツ語としての意味はないと本人が語っています。",
   "en": "Dark, distorted, hard techno from Frankfurt, Germany. DJ Chris Liebing made up the word for the music he played, and says it has no real meaning in German.",
   "url": "https://themusic.com.au/features/chris-liebing/zuLBwMPCxcQ",
   "ref": {
@@ -279,7 +279,7 @@
   }
  },
  "Signalwave": {
-  "ja": "古いラジオやテレビの断片を、チャンネルを次々に変えるように切り貼りする、ヴェイパーウェイヴのいちばん生の形。「broken transmission」とも呼ばれる。",
+  "ja": "古いラジオやテレビの断片を、チャンネルを次々に変えるように切り貼りする、ヴェイパーウェイヴのいちばん荒削りな形です。「broken transmission」とも呼ばれます。",
   "en": "The rawest form of vaporwave, collaging forgotten radio and TV clips as if flipping through channels. It is also called \"broken transmission\".",
   "url": "https://daily.bandcamp.com/lists/vaporwave-genres-list",
   "ref": {
@@ -288,7 +288,7 @@
   }
  },
  "Speedcore": {
-  "ja": "オランダなどのハードコア・テクノを、さらに速く激しくしたもの。オランダのハードコアがポップになっていった1995年ごろに独立したジャンルになり、オーストラリアのレーベルBloody Fistも早い担い手だった。",
+  "ja": "オランダなどのハードコア・テクノを、さらに速く激しくしたものです。オランダのハードコアがポップになっていった1995年ごろに独立したジャンルになり、オーストラリアのレーベルBloody Fistも初期の担い手でした。",
   "en": "Hardcore techno pushed even faster and harsher. It became a genre of its own around 1995, as Dutch hardcore turned poppier, with the Australian label Bloody Fist among its early movers.",
   "url": "https://boilerroom.tv/article/extreme-bpms/",
   "ref": {
@@ -297,7 +297,7 @@
   }
  },
  "Uplifting Trance": {
-  "ja": "トランスのなかでいちばん旋律が豊かで、気持ちを大きく揺さぶるスタイル。1990年代のプログレッシブ・トランスの流れから生まれ、2000年代にいちばん人気のあるトランスになった。",
+  "ja": "トランスのなかでいちばん旋律が豊かで、気持ちを大きく揺さぶるスタイルです。1990年代のプログレッシブ・トランスの流れから生まれ、2000年代にいちばん人気のあるトランスになりました。",
   "en": "The most melodic and emotional style of trance. It grew out of the 1990s progressive trance wave and became trance's most popular form in the 2000s.",
   "url": "https://insomniac.com/magazine/10-trance-subgenres-you-need-to-know",
   "ref": {
@@ -306,7 +306,7 @@
   }
  },
  "Utopian Virtual": {
-  "ja": "ヴェイパーウェイヴのなかで、とても澄んだ音が特徴のスタイル。Windows 95やSkypeの起動音など、ひと昔前のコンピューターや商業の音を使い、2011年のJames Ferraro「Far Side Virtual」から生まれた。",
+  "ja": "ヴェイパーウェイヴのなかで、とても澄んだ音が特徴のスタイルです。Windows 95やSkypeの起動音など、ひと昔前のパソコンやソフトの音を使い、2011年のJames Ferraro「Far Side Virtual」から生まれました。",
   "en": "A strand of vaporwave marked by an almost squeaky-clean sound, using the start-up chimes of Windows 95, Skype and other sounds from the not-too-distant past of computing and commerce. It was born with James Ferraro's Far Side Virtual in 2011.",
   "url": "https://daily.bandcamp.com/lists/vaporwave-genres-list",
   "ref": {
@@ -315,7 +315,7 @@
   }
  },
  "ネオ渋谷系": {
-  "ja": "1990年代の渋谷系の響きを引き継ぐ、21世紀の日本のポップの流れ。ネット動画の広がりとともに、Perfumeやきゃりーぱみゅぱみゅのような世界的なヒットを生んだ。",
+  "ja": "1990年代の渋谷系の響きを引き継ぐ、21世紀の日本のポップの流れです。ネット動画の広がりとともに、Perfumeやきゃりーぱみゅぱみゅのような、世界的にヒットしたアーティストを生みました。",
   "en": "A 21st-century current in Japanese pop that carries the echo of 1990s Shibuya-kei. Alongside the spread of online video it produced global stars such as Perfume and Kyary Pamyu Pamyu.",
   "url": "https://gendai.media/articles/-/87245",
   "ref": {
@@ -324,7 +324,7 @@
   }
  },
  "ボカロ": {
-  "ja": "歌詞と旋律を入れると歌声を合成するソフト、VOCALOIDを使って作る歌。ヤマハが2003年に技術を作り、2007年の「初音ミク」で広く知られた。作り手が曲を動画サイトに出し、聴き手が絵や映像を付けて出し直す、共同の作り方が育った。",
+  "ja": "歌詞と旋律を入れると歌声を合成するソフト、VOCALOIDを使って作る歌です。技術は2003年にヤマハが作り、2007年の「初音ミク」で広く知られるようになりました。作り手が曲を動画サイトに出し、聴き手が絵や映像を付けて改めて投稿する、共同の作り方が育ちました。",
   "en": "Songs made with VOCALOID, software that synthesizes a singing voice from lyrics and melody. Yamaha developed it in 2003, and it became widely known with Hatsune Miku in 2007. A collaborative culture grew up around it, with creators posting songs to video platforms and listeners adding artwork and videos.",
   "url": "https://kotobank.jp/word/%E3%83%9C%E3%83%BC%E3%82%AB%E3%83%AD%E3%82%A4%E3%83%89",
   "ref": {
@@ -333,7 +333,7 @@
   }
  },
  "国風歌舞": {
-  "ja": "神楽、東遊、久米舞など、大陸の音楽が来る前から日本にあった歌と舞。大陸の楽舞が入ってきたのをきっかけに、宮廷の雅楽寮で教えられる芸として整えられた。",
+  "ja": "神楽、東遊、久米舞など、大陸の音楽が来る前から日本にあった歌と舞です。大陸の楽舞が入ってきたのをきっかけに、宮廷の雅楽寮で教えられる芸として整えられました。",
   "en": "Japan's own songs and dances, such as kagura, azuma-asobi and kume-mai, that predate music from the continent. The arrival of continental music and dance led the court's music bureau to organise and teach them.",
   "url": "https://kotobank.jp/word/%E9%9B%85%E6%A5%BD",
   "ref": {
@@ -342,7 +342,7 @@
   }
  },
  "管絃": {
-  "ja": "雅楽のうち、舞を伴わずに楽器だけで演奏する合奏。笙・篳篥・笛の管と、箏・琵琶の絃、羯鼓などの打楽器で演奏する。平安時代、貴族の音楽の集まり「御遊」から生まれた。",
+  "ja": "雅楽のうち、舞を伴わずに楽器だけで演奏する合奏です。笙・篳篥・笛の管と、箏・琵琶の絃、羯鼓などの打楽器で演奏します。平安時代、貴族の音楽の集まり「御遊」から生まれました。",
   "en": "The purely instrumental side of gagaku, played without dance. Winds (shō, hichiriki, flute), strings (koto, biwa) and percussion such as the kakko play together. It grew out of Heian aristocrats' music gatherings called gyoyū.",
   "url": "https://kotobank.jp/word/%E7%AE%A1%E7%B5%83",
   "ref": {
@@ -351,7 +351,7 @@
   }
  },
  "音MAD": {
-  "ja": "1970年代末のテープ編集「MADテープ」から続く、日本のMAD文化から生まれた動画の形。台詞や音を音楽のリズムに合わせて切り貼りするのが特徴で、二次創作やアニメ・ゲームの文化と深く結びついている。",
+  "ja": "1970年代末のテープ編集「MADテープ」から続く、日本のMAD文化から生まれた動画の形です。台詞や音を音楽のリズムに合わせて切り貼りするのが特徴で、二次創作やアニメ・ゲームの文化と深く結びついています。",
   "en": "A video form that grew from Japan's MAD culture, which goes back to the \"MAD tape\" audio edits of the late 1970s. Its mark is cutting dialogue and sounds to fit a song's rhythm, and it is closely tied to fan works and anime and game culture.",
   "url": "https://cir.nii.ac.jp/crid/1390871923451585024",
   "ref": {
@@ -360,7 +360,7 @@
   }
  },
  "Drift Phonk": {
-  "ja": "1990年代のMemphis Rapの流れをくむphonkから生まれ、ロシアのプロデューサーたちが広めたスタイル。不気味なリズムと音程をずらした旋律が特徴で、ドリフト走行の動画とともにTikTokで広まった。",
+  "ja": "1990年代のMemphis Rapの流れをくむphonkから生まれ、ロシアのプロデューサーたちが広めたスタイルです。不気味なリズムと音程をずらした旋律が特徴で、ドリフト走行の動画とともにTikTokで広まりました。",
   "en": "A style of phonk, itself rooted in 1990s Memphis rap, championed by Russian producers. Known for ominous rhythms and detuned melodies, it spread on TikTok paired with videos of drift racing.",
   "url": "https://www.unisc.edu.au/about/unisc-news/news-archive/2024/april/how-a-global-crisis-drift-racing-and-memphis-hip-hop-gave-us-phonk-the-music-of-the-tiktok-generation",
   "ref": {
@@ -369,7 +369,7 @@
   }
  },
  "Flashcore": {
-  "ja": "スピードコアのなかでも最も実験的な領域にある、ダンスを目的としない電子音楽。フランスのLa Peste（Laurent Mialon）が名付けた言葉で、彼のレーベルHangars Liquidesでは、2001年ごろから4つ打ちのキックをばらし、短いノイズや電子音響の響きで組み立てた曲が中心になった。",
+  "ja": "スピードコアのなかでも最も実験的な領域にある、ダンスを目的としない電子音楽です。フランスのLa Peste（Laurent Mialon）が名付けた言葉で、彼のレーベルHangars Liquidesでは、2001年ごろから4つ打ちのキックをばらし、短いノイズや電子音響の響きで組み立てた曲が中心になりました。",
   "en": "Non-danceable electronic music at the far experimental edges of speedcore. Coined by French artist La Peste (Laurent Mialon), the term came to define the sound of his label Hangars Liquides around 2001, deconstructing the four-on-the-floor kick into brief bursts of noise and electroacoustic textures.",
   "url": "https://web.archive.org/web/20080513065807/http://www.spannered.org/music/1181/",
   "ref": {
@@ -378,7 +378,7 @@
   }
  },
  "Progressive Trance": {
-  "ja": "1990年代半ばのイギリスで、プログレッシブ・ハウスの流れとともに育ったトランス。SashaやJohn Digweedらがブレイクビーツやハウス、テクノの要素を取り入れ、長くうねるように感情を高めるDJセットを生み出しました。初期を支えたレーベルには、1992年設立のPlatipusやHooj Choonsなどがあります。",
+  "ja": "1990年代半ばのイギリスで、プログレッシブ・ハウスの流れとともに育ったトランスです。SashaやJohn Digweedらがブレイクビーツやハウス、テクノの要素を取り入れ、長くうねるように感情を高めるDJセットを生み出しました。初期を支えたレーベルには、1992年設立のPlatipusやHooj Choonsなどがあります。",
   "en": "Trance that grew in mid-1990s Britain alongside progressive house. DJs like Sasha and John Digweed incorporated breakbeat, house, and techno to craft long, hypnotic, emotional sets, with Platipus (founded in 1992) and Hooj Choons serving as early cornerstones.",
   "url": "https://www.beatportal.com/articles/51518-beatports-definitive-history-of-trance",
   "ref": {
@@ -387,7 +387,7 @@
   }
  },
  "Footcore": {
-  "ja": "フットワーク（ジューク）に、ブレイクコアやハードコアを掛け合わせた音楽。2019年4月、Dochakuso Recordsが19曲入りのコンピレーション『FOOTCORE COMPILATION』でこの名前を掲げ、「やりすぎたFootwork Jungle」と紹介した。2020年には24曲入りの第2弾も発表された。",
+  "ja": "フットワーク（ジューク）に、ブレイクコアやハードコアを掛け合わせた音楽です。2019年4月、Dochakuso Recordsが19曲入りのコンピレーション『FOOTCORE COMPILATION』でこの名前を掲げ、「やりすぎたFootwork Jungle」と紹介しました。2020年には24曲入りの第2弾も発表されました。",
   "en": "Music that crosses footwork (juke) with breakcore and hardcore. In April 2019, Dochakuso Records introduced the term with the 19-track compilation FOOTCORE COMPILATION, describing it as \"Footwork Jungle gone too far\"; a second, 24-track volume followed in 2020.",
   "url": "https://dochakuso.net/release/dcks-0084.html",
   "ref": {
@@ -396,7 +396,7 @@
   }
  },
  "Big Room House": {
-  "ja": "トランス風の長い盛り上げのあとに、音数を絞ったエレクトロ風のドロップが来る、1分間に126〜132拍ほどのハウス。2010年代のはじめ、Swedish House Mafiaの活動の終わりごろから大きなフェスのステージで広まった。",
+  "ja": "トランス風の長い盛り上がりのあとに、音数を絞ったエレクトロ風のドロップが来る、1分間に126〜132拍ほどのハウスです。2010年代のはじめ、Swedish House Mafiaの活動の終わりごろから大きなフェスのステージで広まりました。",
   "en": "House at roughly 126-132 BPM, built on long trance-like build-ups, a sparse electro-style drop and plenty of reverb. It spread across big festival main stages in the early 2010s, around the time Swedish House Mafia disbanded.",
   "url": "https://web.archive.org/web/20160714190456/https://edm.com/articles/2014/9/17/Why-Big-Room-House-Is-Already-Dead",
   "ref": {
@@ -405,7 +405,7 @@
   }
  },
  "Chipbreak": {
-  "ja": "GAMEBOYなどのゲーム機の音で作るチップチューンの流れの一つ。イギリスのSabrepulseが先駆けの一人で、2006年1月にアルバム『Chipbreak Wars』を出した。",
+  "ja": "GAMEBOYなどのゲーム機の音で作るチップチューンの流れの一つです。イギリスのSabrepulseが先駆けの一人で、2006年1月にアルバム『Chipbreak Wars』を出しました。",
   "en": "A strand of chipmusic made with game hardware, most notably the Game Boy. Brighton's Sabrepulse was one of its pioneers; his album Chipbreak Wars came out in January 2006 on Give Daddy The Knife / Merryworks Japan.",
   "url": "https://sabrepulse.bandcamp.com/album/chipbreak-wars",
   "ref": {
@@ -414,7 +414,7 @@
   }
  },
  "Orbcore": {
-  "ja": "イギリス・ブリストルのbye2が自分の音楽につけた呼び名で、ジャングルやブレイクコアに近い音。2020年のアルバム『Ghost Worm』の舞台「Orb Universe」と同じ「Orb」を使い、本人は型にしばられない「なんでもあり」の言葉だと話している。",
+  "ja": "イギリス・ブリストルのbye2が自分の音楽につけた呼び名で、音はジャングルやブレイクコアに近いものです。2020年のアルバム『Ghost Worm』の舞台「Orb Universe」と同じ「Orb」を使い、本人は型にしばられない「なんでもあり」の言葉だと話しています。",
   "en": "The name Bristol producer bye2 gives to their own music, which is often compared to jungle and breakcore. It shares the 'Orb' of the Orb Universe, the imaginary setting of bye2's 2020 album Ghost Worm, and bye2 calls it a junk term that means anything goes.",
   "url": "https://web.archive.org/web/20240417135207/https://www.ethereal.press/post/bye2-interview",
   "ref": {
@@ -423,7 +423,7 @@
   }
  },
  "Rare Phonk": {
-  "ja": "フォンクの流れの一つで、フロリダの影響を受けた、すっきりしたトラップに近い音。トラックの音に埋もれずラップの声がはっきり前に出て聞こえるのが特徴で、YouTubeでメンフィス・ラップを紹介するRyan Celsiusがこう呼んでいる。",
+  "ja": "フォンクの流れの一つで、フロリダの影響を受けた、すっきりしたトラップに近い音です。トラックの音に埋もれずラップの声がはっきり前に出て聞こえるのが特徴で、YouTubeでメンフィス・ラップを紹介するRyan Celsiusがこう呼んでいます。",
   "en": "A strand of phonk with Florida roots and a cleaner, almost mainstream trap sound, where the rapper's voice stays clear on top of the mix. The term was coined by Memphis-rap YouTube curator Ryan Celsius, as reported by Rolling Stone in 2021.",
   "url": "https://www.rollingstone.com/music/music-features/three-6-mafia-dj-paul-russia-1161400/",
   "ref": {
@@ -432,7 +432,7 @@
   }
  },
  "Depressive Breakcore": {
-  "ja": "sewerslvtが自分の曲につけたジャンル名。深くリバーブをかけたシンセの響きのなか、アーメンブレイクをあまり刻まずに鳴らし続ける、鬱々としたブレイクコアを指す。「Draining Love Story」の人気をきっかけにTikTokやSpotifyで広まり、似た作風の作り手が大勢現れた。",
+  "ja": "sewerslvtが自分の曲につけたジャンル名です。深くリバーブをかけたシンセの響きのなか、アーメンブレイクをあまり刻まずに鳴らし続ける、鬱々としたブレイクコアを指します。「Draining Love Story」の人気をきっかけにTikTokやSpotifyで広まり、似た作風の作り手が大勢現れました。",
   "en": "A genre name coined by sewerslvt for this sound: gloomy breakcore featuring heavily reverbed synth pads and a continuously running, barely chopped Amen break. Following the breakthrough of \"Draining Love Story,\" the style spread across TikTok and Spotify, inspiring many other producers.",
   "url": "https://note.com/shigi_nagisa/n/n8b119679c2d6",
   "ref": {
@@ -441,7 +441,7 @@
   }
  },
  "ポンチャック": {
-  "ja": "流行歌を切れ目なくつないで歌い、かけ声や合いの手を重ねていく、韓国の大衆音楽。観光バスのガイドだった李博士（イ・パクサ）が1989年のカセット『シンパラム李博士 1集』で人気を集め、1996年には日本でもアルバムが出た。",
+  "ja": "流行歌を切れ目なくつないで歌い、かけ声や合いの手を重ねていく、韓国の大衆音楽です。観光バスのガイドだった李博士（イ・パクサ）が1989年のカセット『シンパラム李博士 1集』で人気を集め、1996年には日本でもアルバムが出ました。",
   "en": "A style of Korean popular music that strings together well-known songs into nonstop medleys, topped with shouts and ad-libs. Lee Park-sa, a former tour-bus guide, had a hit with his 1989 cassette Shinparam Ipaksa 1 and released albums in Japan in 1996.",
   "url": "https://brutus.jp/post-425034/",
   "ref": {
@@ -450,7 +450,7 @@
   }
  },
  "Brass Band": {
-  "ja": "金管楽器と打楽器で編成する楽団。イギリスでは1810年代にナポレオン戦争から戻った軍楽隊の楽士が始め、1820年代の終わりから町や炭鉱の楽団へ広がった。",
+  "ja": "金管楽器と打楽器で編成する楽団です。イギリスでは1810年代にナポレオン戦争から戻った軍楽隊の楽士が始め、1820年代の終わりから町や炭鉱の楽団へ広がりました。",
   "en": "A band made up of brass instruments and percussion. In Britain, military musicians returning from the Napoleonic Wars formed the first ones in the 1810s, and civilian town and colliery bands followed from the late 1820s.",
   "url": "https://doi.org/10.1017/S0018246X24000372",
   "ref": {
@@ -459,7 +459,7 @@
   }
  },
  "Chopped and Screwed": {
-  "ja": "1990年代はじめにヒューストン南部でDJ Screwが始めたヒップホップのミックスの手法。同じレコード2枚のあいだを行き来しながらテープに録り、それをさらに遅く回して、ゆっくりと重い音にする。",
+  "ja": "1990年代はじめにヒューストン南部でDJ Screwが始めた、ヒップホップのミックスの手法です。同じレコード2枚のあいだを行き来しながらテープに録り、それをさらに遅く回して、ゆっくりと重い音にします。",
   "en": "A hip hop mixing style developed by DJ Screw on Houston's Southside in the early 1990s: cutting back and forth between two copies of one record onto tape, then slowing the taped mix down further.",
   "url": "https://daily.redbullmusicacademy.com/2015/05/dj-screw-feature",
   "ref": {
@@ -468,7 +468,7 @@
   }
  },
  "Folk": {
-  "ja": "楽譜ではなく耳で聞いて、家族や身近な集まりのなかで受け継がれてきた音楽。多くは農村に根ざし、仕事や儀式などの暮らしの場と結びついている。",
+  "ja": "楽譜ではなく耳で聞いて覚えることで、家族や身近な集まりのなかで受け継がれてきた音楽です。多くは農村に根ざし、仕事や儀式などの暮らしの場と結びついています。",
   "en": "Traditional music handed down by ear within families and small communities rather than learned from notation. It is mostly rural in origin and tied to everyday activities such as work and ritual.",
   "url": "https://www.britannica.com/art/folk-music",
   "ref": {
@@ -477,7 +477,7 @@
   }
  },
  "Hard Techno": {
-  "ja": "1990年代はじめに生まれた、速く荒々しいテクノ。Jeff Millsが1992年にベルリンのTresorから出した『Waveform Transmission Vol. 1』の、当時としては速いループの音が、その流れの始まりとされる。",
+  "ja": "1990年代はじめに生まれた、速く荒々しいテクノです。Jeff Millsが1992年にベルリンのTresorから出した『Waveform Transmission Vol. 1』の、当時としては速いループの音が、その流れの始まりとされています。",
   "en": "A faster, harsher strain of techno that took shape in the early 1990s. Jeff Mills's 1992 album \"Waveform Transmission Vol. 1\" on Berlin's Tresor, built on relentless loops at up to 149 bpm, is credited with starting it.",
   "url": "https://djmag.com/features/how-jeff-mills-waveform-vol-1-started-new-era-techno",
   "ref": {
@@ -486,7 +486,7 @@
   }
  },
  "Bubblegum Bass": {
-  "ja": "2013年にロンドンでA. G. Cookが始めたレーベルPC Musicのまわりで生まれた電子ポップ。ユーロダンスの派手なシンセ、グライムの低音、ハッピーハードコアの高い声に、わざとかわいらしさを強調した表現を合わせた音楽で、のちのハイパーポップの最初の波とされる。",
+  "ja": "2013年にロンドンでA. G. Cookが始めたレーベルPC Musicのまわりで生まれた電子ポップです。ユーロダンスの派手なシンセ、グライムの低音、ハッピーハードコアの高い声に、わざとかわいらしさを強調した表現を合わせた音楽で、のちのハイパーポップの最初の波とされています。",
   "en": "Electronic pop from the circle around PC Music, the London label A. G. Cook started in 2013, pairing Eurodance-style synths, grime sub-bass and pitched-up happy-hardcore vocals with a deliberately cute image. It is considered the first wave of what became hyperpop.",
   "url": "https://pitchfork.com/features/article/the-lost-promises-of-hyperpoptimism/",
   "ref": {
@@ -495,7 +495,7 @@
   }
  },
  "Indietronica": {
-  "ja": "ロックに根をもつバンドが、シンセサイザーやサンプラー、ドラムマシンを使って作る音楽をまとめた呼び名。1990年代はじめのStereolabやDisco Infernoが最初の波で、2000年代に宅録とソフトシンセが広まって一気に増えた。",
+  "ja": "ロックに根をもつバンドが、シンセサイザーやサンプラー、ドラムマシンを使って作る音楽をまとめた呼び名です。1990年代はじめのStereolabやDisco Infernoが最初の波で、2000年代に宅録とソフトシンセが広まって一気に増えました。",
   "en": "A catch-all for rock-rooted acts making music with synthesizers, samplers and drum machines, drawing on krautrock, synth-pop and early electronic composers. The first wave came in the early 1990s with Stereolab and Disco Inferno, and it grew fast in the 2000s as home recording spread.",
   "url": "https://www.allmusic.com/style/indie-electronic-ma0000012275",
   "ref": {
@@ -504,7 +504,7 @@
   }
  },
  "Tsonga Disco": {
-  "ja": "南アフリカで、おもにツォンガ語で歌われるディスコ。1985年にPaul Ndlovuが最初の曲を出したのが始まりで、のちにJoe Shirimaniが自作やPenny Pennyのプロデュースで受け継いだ。",
+  "ja": "南アフリカで、おもにツォンガ語で歌われるディスコです。1985年にPaul Ndlovuが最初の曲を出したのが始まりで、のちにJoe Shirimaniが自作やPenny Pennyのプロデュースで受け継ぎました。",
   "en": "Disco from South Africa sung mainly in Xitsonga. It began with Paul Ndlovu's first songs in 1985 and was carried on by Joe Shirimani, both in his own records and as writer-producer for Penny Penny.",
   "url": "https://journal.ru.ac.za/index.php/africanmusic/article/view/1230",
   "ref": {
@@ -513,7 +513,7 @@
   }
  },
  "ニューミュージック": {
-  "ja": "1970年代前半から出てきた日本のポピュラー音楽。フォークやロックの影響を受けた歌い手が自分で曲を作って歌い、それまでの歌謡曲と違って、アルバムとコンサートを中心に支持を集めた。",
+  "ja": "1970年代前半から出てきた日本のポピュラー音楽です。フォークやロックの影響を受けた歌い手が自分で曲を作って歌い、それまでの歌謡曲と違って、アルバムとコンサートを中心に支持を集めました。",
   "en": "Japanese popular music that emerged in the early 1970s, made mostly by singer-songwriters influenced by folk and rock. Unlike kayōkyoku, it won its audience mainly through albums and concerts rather than the media-driven hit system.",
   "url": "https://kotobank.jp/word/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF",
   "ref": {
@@ -522,7 +522,7 @@
   }
  },
  "Ambient Rap": {
-  "ja": "Ambient Pluggからさらに派生したラップ。浮遊感のあるシンセの音、変則的なドラム、気だるくつぶやくような歌い方、皮肉でダークな歌詞が特徴で、2026年にSIE Collectiveのkllhhrの「skin」がバイラルヒットして注目が集まった。",
+  "ja": "Ambient Pluggからさらに派生したラップです。浮遊感のあるシンセの音、変則的なドラム、気だるくつぶやくような歌い方、皮肉でダークな歌詞が特徴で、2026年にSIE Collectiveのkllhhrの「skin」がバイラルヒットして注目が集まりました。",
   "en": "A further offshoot of ambient plugg, with floating synths, irregular hi-hats, a languid, mumbled flow and ironic, dark lyrics. It drew wide attention in 2026 after \"skin\" by kllhhr of SIE Collective went viral.",
   "url": "https://note.com/hotmilkissweet/n/n08c17f305db0",
   "ref": {
@@ -531,7 +531,7 @@
   }
  },
  "Ambient Plugg": {
-  "ja": "Pluggから派生したサブジャンル。Izaya Tiji、Duwap Kaine、SummrsらSlayworld周辺のアーティストが源流として語られることが多く、990xや.cutspaceなどクリック＆カット系の電子音楽の作り手と合流して、一つのジャンルになった。",
+  "ja": "Pluggから派生したサブジャンルです。Izaya Tiji、Duwap Kaine、SummrsらSlayworld周辺のアーティストが源流として語られることが多く、その流れが990xや.cutspaceなどクリック＆カット系の電子音楽の作り手と合流して、一つのジャンルになりました。",
   "en": "An offshoot of plugg. Its roots are usually traced to Izaya Tiji, Duwap Kaine, Summrs and others around Slayworld, and it settled into a genre of its own when it met click-and-cut electronic producers such as 990x and .cutspace.",
   "url": "https://note.com/hotmilkissweet/n/n08c17f305db0",
   "ref": {
@@ -540,7 +540,7 @@
   }
  },
  "Plugg": {
-  "ja": "アトランタのプロデューサーMexikoDroが、StoopidXoolと2013年に作った集団BeatPluggzから始まったトラップの一種。Zaytovenの影響を受けた激しい重低音（808）と、くり返し耳に残るメロディーで、SoundCloudを通して広まった。",
+  "ja": "アトランタのプロデューサーMexikoDroが、StoopidXoolと2013年に作った集団BeatPluggzから始まったトラップの一種です。Zaytovenの影響を受けた激しい重低音（808）と、くり返されて耳に残るメロディーで、SoundCloudを通して広まりました。",
   "en": "A style of trap that began in Atlanta with BeatPluggz, the collective that producer MexikoDro formed with StoopidXool in 2013. Its aggressive 808s and hypnotic melodies, drawn from Zaytoven's production, spread quickly across SoundCloud.",
   "url": "https://soundcloud.com/stories/post/dive-into-atlantas-underground-hip-hop-community-in-scenes-plugg",
   "ref": {
@@ -549,7 +549,7 @@
   }
  },
  "Dark Plugg": {
-  "ja": "Pluggから分かれた暗い作風。地を揺らすような重低音（808）とゆがんだメロディーが特徴で、tdf、boolymon、perc40らのプロデューサーが形を作ってきた。",
+  "ja": "Pluggから分かれた暗い作風です。地を揺らすような重低音（808）とゆがんだメロディーが特徴で、tdf、boolymon、perc40らのプロデューサーが形を作ってきました。",
   "en": "A darker offshoot of plugg, built on enormous 808s and warped melodies, defined and refined by producers such as tdf, boolymon and perc40.",
   "url": "https://www.thefader.com/2025/02/13/goxan-lazer-dim-700-dark-plugg-producuer-interview",
   "ref": {
@@ -558,7 +558,7 @@
   }
  },
  "Stepteam": {
-  "ja": "ivvys、maajins、sxpranoの3人のプロデューサー集団#stepTeamから生まれた作風で、つまずいて跳ねるように聞こえる変則的なドラムが特徴。リズムの元として、ivvysはアンビエントなトラップ、EDM、フットワークを挙げている。",
+  "ja": "ivvys、maajins、sxpranoの3人のプロデューサー集団#stepTeamから生まれた作風で、つまずいて跳ねるように聞こえる変則的なドラムが特徴です。リズムの元として、ivvysはアンビエントなトラップ、EDM、フットワークを挙げています。",
   "en": "The style of #stepTeam, the producer trio of ivvys, maajins and sxprano, built on syncopated drums that seem to skip, stutter and glitch. ivvys names ambient trap, EDM and footwork as the sources of its rhythms.",
   "url": "https://www.thefader.com/2025/05/01/ivvys-stepteam-producer-interview",
   "ref": {
@@ -567,7 +567,7 @@
   }
  },
  "Experimental Hip Hop": {
-  "ja": "決まった音ではなく、作り方の姿勢を指すヒップホップの呼び名。ドリルやブーンバップのようにドラムで聞き分けられるものではなく、大手レーベルのふつうのラップの枠から外れたものが、広く「エクスペリメンタル」と呼ばれてきた。",
+  "ja": "ヒップホップのなかで、決まった音ではなく作り方の姿勢を指す呼び名です。ドリルやブーンバップのようにドラムで聞き分けられるものではなく、大手レーベルのふつうのラップの枠から外れたものが、広く「エクスペリメンタル」と呼ばれてきました。",
   "en": "A label for hip hop that names an approach rather than a sound. Unlike drill or boom bap, it cannot be identified by its drums alone, and almost anything that steps outside the confines of a conventional major-label rap release has been called experimental.",
   "url": "https://www.okayplayer.com/so-what-exactly-is-experimental-rap-anyway-we-asked-six-rappers-producers-and-journalists/1430855",
   "ref": {
@@ -576,7 +576,7 @@
   }
  },
  "Krush Club": {
-  "ja": "HexDから派生したダンスミュージック。Hyperpopの影響が強く、あえて音質を粗く荒らした（ビットクラッシュした）音が多い。2022年の終わりごろにLumi Athenaの「Smoke It Off!」がTikTokで広まり、似た曲がたくさん作られた。",
+  "ja": "HexDから派生したダンスミュージックです。Hyperpopの影響が強く、あえて音質を粗くした（ビットクラッシュした）音が多く使われます。2022年の終わりごろにLumi Athenaの「Smoke It Off!」がTikTokで広まり、似た曲がたくさん作られました。",
   "en": "A dance offshoot of HexD with a strong hyperpop influence, usually (though not always) bitcrushed. After Lumi Athena's \"Smoke It Off!\" spread on TikTok around the end of 2022, a wave of similar tracks followed.",
   "url": "https://note.com/hotmilkissweet/n/nd9b5de9e1194",
   "ref": {
@@ -585,7 +585,7 @@
   }
  },
  "Budots": {
-  "ja": "フィリピンのダバオ市で生まれた電子ダンス音楽と、それに合わせた踊り。テンポは140BPMほどで、太いベース、サイレン、拍をずらしたシンセに、ビサヤ語の歌、動物の鳴き声や街の音、おどけた掛け声などが合わさるのが特徴。名前は「怠け者」を指すビサヤ語の俗語から来ている。DJ Love（Sherwin Tuna）が先駆けとされ、YouTubeやTikTokを通じて国じゅうに広まった。",
+  "ja": "フィリピンのダバオ市で生まれた電子ダンス音楽と、それに合わせた踊りです。テンポは140BPMほどで、太いベース、サイレン、拍をずらしたシンセに、ビサヤ語の歌、動物の鳴き声や街の音、おどけた掛け声などが合わさるのが特徴です。名前は「怠け者」を指すビサヤ語の俗語から来ています。DJ Love（Sherwin Tuna）が先駆けとされ、YouTubeやTikTokを通じて国じゅうに広まりました。",
   "en": "Electronic dance music, and the dance that goes with it, from Davao City in the Philippines. Tracks run at about 140 BPM, driven by chunky bass, sirens and syncopated synths, layered with Bisaya vocals, animal and street sounds, and playful jokes. The name comes from Bisaya slang for a slacker. DJ Love (Sherwin Tuna) is widely credited as its pioneer, and it spread across the country through YouTube and TikTok.",
   "url": "https://www.nme.com/features/budots-genre-future-dj-love-boiler-room-manila-community-radio-3555062",
   "ref": {
@@ -594,7 +594,7 @@
   }
  },
  "Jedag Jedug": {
-  "ja": "インドネシアのリミックス音楽を中心に、速く、力強いビートと重低音のEDMを指す言葉。名前は、ビートの「ドゥッ、ドゥッ」という音から来ている。SNSの利用者が、ダンドゥットを混ぜてリミックスしたEDMを呼ぶのに使い始め、コロナ禍のTikTokで広まった。ビートに合わせて写真や映像がテンポよく切り替わる動画編集とセットで親しまれている。",
+  "ja": "インドネシアのリミックス音楽を中心に、速く力強いビートと重低音のEDMを指す言葉です。名前は、ビートの「ドゥッ、ドゥッ」という音から来ています。SNSの利用者が、ダンドゥットを混ぜてリミックスしたEDMを呼ぶのに使い始め、コロナ禍のTikTokで広まりました。ビートに合わせて写真や映像がテンポよく切り替わる動画編集とセットで親しまれています。",
   "en": "A term for fast, bass-heavy EDM, especially Indonesian remix music. The name is an onomatopoeia for the beat (\"dug, dug\"). Social media users began using it for EDM remixed with dangdut, and it spread on TikTok during the pandemic, closely tied to video edits that flash photos and clips in sync with the beat.",
   "url": "https://journal.unnes.ac.id/sju/jsm/article/view/75278",
   "ref": {

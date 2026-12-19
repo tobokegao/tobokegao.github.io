@@ -6,7 +6,7 @@
 - Tobokegaoの出演: ライブ（28:20〜29:00）
 
 ## 出演者
-Rophon、タマネギ炒め、Yokemura（YMCK）、YS、FreeTime（だれでも音を出せる時間）、OldTypeUseIncom、sdhizumi、ウラボロシ、Tobokegao（出番順）。VJはBeepBoyさん、PAはquad（luvtrax）さん。
+Rophon、タマネギ炒め、Yokemura（YMCK）、YS、FreeTime（だれでも音を出せる時間）、OldTypeUseIncom、sdhizumi、ウラボロシ、Tobokegao（出番順）でした。VJはBeepBoyさん、PAはquad（luvtrax）さんでした。
 
 ## イベントについて
 ファミコンやGAMEBOYなど、Lo-Bitな音源の音にまみれて、お酒を飲みながらわいわいする、ゆるいイベントです。前回の来場者アンケートで名前が挙がり、Tobokegaoの出演が決まりました。

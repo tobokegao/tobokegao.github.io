@@ -3,7 +3,7 @@
 - 会場: 早稲田 音楽喫茶 茶箱
 - 主催: PROJECT MAGIC CANVAS!
 - 出演: Ten-ichiさん、sdhizumiさん、ウラボロシさん、KIZAN518さん、市ノ宮アキハさん（A.I.E.S.S.）、Tobokegao
-- Tobokegaoの出演: 最初の出番（14:00〜14:45）。都合により当日は行けず、sdhizumiさんがTobokegaoのデータを代わりに演奏しました。
+- Tobokegaoの出演: 最初の出番（14:00〜14:45）でしたが、都合により当日は行けず、sdhizumiさんがTobokegaoのデータを代わりに演奏しました。
 
 ## ふりかえり
 ゲームボーイアドバンスSPから、ノイズを45分間変化させ続けるライブとして用意しました。このときの録音は、6月27日にMixcloudで公開しました。
