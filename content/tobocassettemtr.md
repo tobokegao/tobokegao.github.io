@@ -24,7 +24,7 @@ GitHubのReleasesから、最新版のZIPファイルをダウンロードでき
 - HISS・HUM・WOW/FLUTは、入り切りではなく量のつまみ。0はなし、5はモデルの量、10はMTRより多い量
 - REC CALとPLAY CALで録音と再生のレベルを合わせる。TAPE LEVELメーターで、テープをどれだけ押しているかが分かる
 - BYPASSは短いクロスフェードで切り替わる。プチッというノイズは出ない
-- 画面の大きさは60〜150%（パネルを右クリック）
+- 画面の大きさは50〜150%（パネルを右クリック）
 - 画面は、このプラグインのためにBlenderで作った3Dモデルの画像。1入力ぶんの操作パネルを真上から見た絵
 
 ## 使いかた
@@ -89,7 +89,7 @@ This plugin is an independent work. It is not affiliated with, endorsed by, or s
 - HISS, HUM and WOW/FLUT are knobs, not just switches: 0 turns them off, 5 is the modeled amount, and 10 is more than the recorder had.
 - REC CAL and PLAY CAL trim the record and playback levels, and the TAPE LEVEL meter shows how hard the tape is driven.
 - BYPASS switches with a short crossfade, so there is no click.
-- The panel scales from 60% to 150% (right-click the panel).
+- The panel scales from 50% to 150% (right-click the panel).
 - The panel is a render of a 3D model made for this plugin with Blender: one input strip seen from straight above.
 
 ## How to use it
