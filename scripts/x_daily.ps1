@@ -5,7 +5,7 @@
 $ErrorActionPreference = "Stop"
 # claude writes UTF-8; without this PowerShell 5 reads it as cp932 and the log is garbled
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
-$OutputEncoding = [System.Text.Encoding]::UTF8
+$OutputEncoding = New-Object System.Text.UTF8Encoding $false
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
 $env:PYTHONUTF8 = "1"
@@ -18,6 +18,7 @@ Remove-Item Env:ANTHROPIC_API_KEY -ErrorAction SilentlyContinue
 # ToolSearch finds mcp__claude-in-chrome__* without the token, not with it).
 # Use the normal sign-in, and drop the variable in case the machine sets it.
 Remove-Item Env:CLAUDE_CODE_OAUTH_TOKEN -ErrorAction SilentlyContinue
+$start = Get-Date
 $day = Get-Date -Format "yyyy-MM-dd"
 $dir = Join-Path $root "work\x\daily"
 New-Item -ItemType Directory -Force -Path $dir | Out-Null
@@ -36,4 +37,18 @@ $prompt = Get-Content -Raw -Encoding UTF8 (Join-Path $PSScriptRoot "x_daily_prom
 # claude writes notices to stderr; with "Stop" PowerShell 5 would treat them as a failure
 $ErrorActionPreference = "Continue"
 # Out-File: a plain *> would write the log in UTF-16 (PowerShell 5)
-claude -p $prompt --chrome --allowedTools $allowed 2>&1 | Out-File -Encoding utf8 (Join-Path $dir "$day.log")
+# The routine goes in through the pipe: as an argument, PowerShell 5 cuts it at the first " in it
+$prompt | claude -p --chrome --allowedTools $allowed 2>&1 | Out-File -Encoding utf8 (Join-Path $dir "$day.log")
+
+# The task ends with 0 even when the routine stopped halfway (2026-12-22 to 26 went unnoticed
+# for five days). It worked when merge finished, and either found nothing new or its commit of
+# data/memo is on origin's renewal. Otherwise tell the phone.
+$merged = Join-Path $dir "merged.txt"
+$worked = $false
+if ((Test-Path $merged) -and (Get-Item $merged).LastWriteTime -gt $start) {
+  $new = (Get-Content -Raw $merged).Trim()
+  $worked = ($new -eq "0") -or [bool](git log origin/renewal --since="$($start.ToString('o'))" --format=%h -- data/memo)
+}
+if (-not $worked) {
+  & (Join-Path $PSScriptRoot "x_daily_notify.ps1") -Day $day 2>&1 | Out-File -Encoding utf8 (Join-Path $dir "$day-notify.log")
+}

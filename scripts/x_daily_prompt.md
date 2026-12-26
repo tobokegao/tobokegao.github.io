@@ -19,6 +19,7 @@
    - `https://x.com/to6okegao`（自分のポスト）と`https://x.com/to6okegao/with_replies`（返信）: 知っている番号は`python scripts/x_daily.py known own`
    - `https://x.com/to6okegao/reposts`（リポスト）: 知っている番号は`python scripts/x_daily.py known rt`
    - 開いたら4秒待ち、`scripts/x_profile_collect.js`の中身をそのまま`javascript_tool`で実行し、続けて`await __xc.run([知っている番号を文字列で], 40000)`を実行する。`done`がtrueになるまで、`await __xc.run([...], 40000)`をくり返す（20回まで）。
+   - 返ってくる`posts`はいまページにあるポストの数、`read`はそのうち番号を読めた数。`posts`があるのに`read`が0なら、Xがページの作りを変えている。スクリプトをその場で書き換えて拾わず、そこで止める。報告のいちばん上に「Xのページの作りが変わって、取り込みが止まっている」と書き、リンクの形など直すときの手がかりを残す。
    - `__xc.chunk(0)`、`__xc.chunk(1)`…で、新しい番号を45件ずつ受け取る（`chunks`の数だけ）。browser_batchでまとめて受け取ってよい。
    - 自分のポストと返信の番号は`work/x/browse/new_own.txt`に、リポストの番号は`work/x/browse/new_rt.txt`に、受け取った順にスペース区切りで書く（2つのタブの自分のポストは、同じファイルに続けて書く）。
    - 「ポスト」「返信」「リポスト」のタブがなかったり、ログインしていなかったりしたら、そのページは飛ばして報告に書く。

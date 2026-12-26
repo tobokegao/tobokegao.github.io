@@ -64,3 +64,4 @@
 - [0047 アーカイブで途中までのリポストは、全文を読み直す](0047-retweets-in-full.md)
 - [0048 メモの検索の索引は、ポストを1日ごとのページにして作る](0048-search-index-by-day.md)
 - [0049 Tobo Exciterのデモ動画は、ファイルをサイトに置いて出す](0049-video-file-on-the-site.md)
+- [0050 Xの取り込みが止まった日は、スマホに知らせる](0050-tell-the-phone-when-x-stops.md)

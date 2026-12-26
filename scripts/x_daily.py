@@ -22,6 +22,8 @@ BROWSE = ROOT / "work" / "x" / "browse"
 CACHE = ROOT / "work" / "x" / "all_posts.json"
 OWN, RT = BROWSE / "own_ids.txt", BROWSE / "rt_ids.txt"
 NEW_OWN, NEW_RT = BROWSE / "new_own.txt", BROWSE / "new_rt.txt"
+# how many new ids the last finished merge had; x_daily.ps1 reads it to tell whether the run worked
+MERGED = ROOT / "work" / "x" / "daily" / "merged.txt"
 
 
 def read(p: Path) -> list[str]:
@@ -60,11 +62,13 @@ def merge() -> int:
         p.unlink(missing_ok=True)
     print(f"new: {len(new_own)} own posts and replies, {len(new_rt)} reposts")
     if not new_own and not new_rt:
+        MERGED.write_text("0", encoding="utf-8")
         return 0
     run("scripts/x_browse.py")
     run("scripts/x_notes.py")
     if new_own:  # log candidates; x_urls.py skips the posts it already has
         run("scripts/x_urls.py", *[f"https://x.com/i/status/{i}" for i in new_own], check=False)
+    MERGED.write_text(str(len(new_own) + len(new_rt)), encoding="utf-8")
     return 0
 
 
