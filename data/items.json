@@ -1,5 +1,35 @@
 [
  {
+  "id": "niconico:sm47192584",
+  "source": "niconico",
+  "type": "video",
+  "title": "心配ご無用！",
+  "artist": "Tobokegao",
+  "date": "2026-12-21",
+  "url": "https://www.nicovideo.jp/watch/sm47192584",
+  "image": "https://nicovideo.cdn.nimg.jp/thumbnails/47192584/47192584.66612177.L"
+ },
+ {
+  "id": "youtube:-zZgzf4ap80",
+  "source": "youtube",
+  "type": "video",
+  "title": "TOBO SAMPLER",
+  "artist": "Tobokegao",
+  "date": "2026-12-06",
+  "url": "https://www.youtube.com/watch?v=-zZgzf4ap80",
+  "image": "https://i.ytimg.com/vi/-zZgzf4ap80/mqdefault.jpg"
+ },
+ {
+  "id": "niconico:sm47130871",
+  "source": "niconico",
+  "type": "video",
+  "title": "YTPMV向けの多機能アルペジオ機能付きサンプラー作りました",
+  "artist": "Tobokegao",
+  "date": "2026-12-06",
+  "url": "https://www.nicovideo.jp/watch/sm47130871",
+  "image": "https://nicovideo.cdn.nimg.jp/thumbnails/47130871/47130871.81537181.L"
+ },
+ {
   "id": "youtube:tiItYxrRvas",
   "source": "youtube",
   "type": "video",
