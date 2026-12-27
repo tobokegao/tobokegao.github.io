@@ -124,6 +124,12 @@ ICONS = {
     "tobosampler": dict(src=HAND / "tobosampler_grid.py", kind="swatch", size=24, hand_grid=True,
                         colors={"d": "#0d2233", "b": "#74beff", "s": "#b4c1cc", "w": "#ffffff"},
                         night_lit="bsw"),
+    # TOBO FX RACK: three panels side by side with their colored headers, drawn on the grid by
+    # icons-src/hand/tobofxrack_grid.py (2026-12-28), in the rack's own colors; at night the
+    # headers in blue and yellow, the curve and the orange knob light up
+    "tobofxrack": dict(src=HAND / "tobofxrack_grid.py", kind="swatch", size=24, hand_grid=True,
+                       colors={"d": "#0d2233", "b": "#006599", "y": "#ffcc00", "o": "#ff7a1a", "w": "#ffffff"},
+                       night_lit="byo"),
 }
 
 WARM = "#ffcc00"   # the light is Tobokegao yellow: highlights and lit edges lean toward it

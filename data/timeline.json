@@ -26,6 +26,26 @@
   },
   {
     "date": "2026-12-27",
+    "id": "20261227-0fbee4",
+    "kind": "other",
+    "ja": "トラックのFXを横に並べて操作できる、REAPER用の無料スクリプト「TOBO FX RACK」を公開",
+    "en": "Released TOBO FX RACK, a free REAPER script for viewing and controlling a track's FX side by side",
+    "source": "web",
+    "links": [
+      {
+        "source": "web",
+        "url": "/tobofxrack/",
+        "name": "TOBO FX RACK特設ページ",
+        "name_en": "TOBO FX RACK page"
+      },
+      {
+        "source": "web",
+        "url": "https://github.com/tobokegao/ToboFXRack/releases/latest"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
     "id": "20261227-52e79b",
     "kind": "live",
     "ja": "ニコニコ生放送「音MADラジオ #55」にゲストで出演",

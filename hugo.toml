@@ -101,6 +101,10 @@ timeZone = "Asia/Tokyo"
     icon = "tobosampler"
     url = "/tobosampler/"
   [[params.projects]]
+    name = "TOBO FX RACK"
+    icon = "tobofxrack"
+    url = "/tobofxrack/"
+  [[params.projects]]
     name = "チップチューンづくりのおすすめツール / Recommended Chiptune Tools"
     icon = "chiptune-tools"
     url = "/post/2026-chiptune-tools/"

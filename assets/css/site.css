@@ -706,6 +706,9 @@ a.src:hover { background: none; outline: 2px solid var(--mark); outline-offset: 
 .tc__parts { max-width: 442px; }
 /* TOBO SAMPLER: the second page (MOD) at the width of the panel above it (744 + the frame) */
 .ts__mod { max-width: 748px; }
+/* TOBO FX RACK: four of its panels, and the tracker at half its 2x size (658 + the frame) */
+.fr__panels { max-width: 748px; }
+.fr__tracker { max-width: 662px; }
 /* a niconico player (the nico shortcode), 16:9 in the same 2px frame as the plug-in screen */
 .nico { max-width: 748px; margin: 24px auto; }
 .nico__player { display: block; box-sizing: border-box; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 2px solid var(--frame); background: var(--frame); }

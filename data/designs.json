@@ -1,5 +1,12 @@
 [
   {
+    "title": "TOBO FX RACK",
+    "kind": "plugin",
+    "date": "2026-12-27",
+    "image": "/img/designs/tobofxrack.webp",
+    "url": "/tobofxrack/"
+  },
+  {
     "title": "TOBO SAMPLER",
     "kind": "plugin",
     "date": "2026-12-06",
