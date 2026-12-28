@@ -1,5 +1,73 @@
 [
   {
+    "date": "2027-06-26",
+    "id": "20270626-c28f77",
+    "kind": "live",
+    "ja": "秋葉原MOGRAで、4枚目のアルバム「Duet for One」のリリースパーティ（出張版To Be Kontinued ナードコア回）を開催予定",
+    "en": "Upcoming release party for 4th album \"Duet for One\" (a traveling nerdcore edition of To Be Kontinued) at MOGRA, Akihabara",
+    "source": "x",
+    "links": [
+      {
+        "source": "x",
+        "url": "https://x.com/to6okegao/status/2137172435455877164"
+      },
+      {
+        "source": "web",
+        "url": "https://livepocket.jp/e/duetforone_2706"
+      }
+    ],
+    "images": [
+      {
+        "src": "/img/news/20270626-2137172435455877164-1.webp",
+        "w": 1800,
+        "h": 1012
+      }
+    ]
+  },
+  {
+    "date": "2027-04-25",
+    "id": "20270425-9f4a20",
+    "kind": "release",
+    "ja": "YTPMV作者によるオリジナルチップチューンのコンピCD「[KEYGEN.NFO]〜ヤタプムブ・ソースミュージック〜」をEstlと主催、M3-2027春で頒布予定（Bandcampでも配信予定）",
+    "en": "Upcoming release of \"[KEYGEN.NFO] ~YTPMV Source Music~\", a compilation CD co-organized with Estl, featuring original chiptunes by YTPMV creators, at M3-2027 Spring (also coming to Bandcamp)",
+    "source": "x",
+    "links": [
+      {
+        "source": "x",
+        "url": "https://x.com/to6okegao/status/2137172837765185888"
+      },
+      {
+        "source": "youtube",
+        "url": "https://www.youtube.com/watch?v=4eQpMTJCyvo"
+      },
+      {
+        "source": "niconico",
+        "url": "https://www.nicovideo.jp/watch/sm47227262"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-25",
+    "id": "20270425-dba401",
+    "kind": "release",
+    "ja": "4枚目のアルバム「Duet for One - ひとり二人羽織」を、M3-2027春で頒布予定（Bandcampでも販売予定）",
+    "en": "Upcoming release of 4th album \"Duet for One\" at M3-2027 Spring (also coming to Bandcamp)",
+    "source": "x",
+    "links": [
+      {
+        "source": "x",
+        "url": "https://x.com/to6okegao/status/2137172334532542636"
+      }
+    ],
+    "images": [
+      {
+        "src": "/img/news/20270425-2137172334532542636-1.webp",
+        "w": 1800,
+        "h": 1012
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "id": "20261230-a2c422",
     "kind": "feature",
