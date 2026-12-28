@@ -22,7 +22,7 @@ DOSのテキスト画面のような見た目で、日本語と英語を一つ�
 - `x_rt_full.py`: アーカイブで本文が途中までのリポストを、fxtwitterで全文に読み直す（`work/x/rt_full.json`、0047）。途中で止めても続きから動く。終わったら`x_notes.py`を回す
 - `x_daily.py` / `x_daily.ps1` / `x_daily_prompt.md` / `x_profile_collect.js`: 上の取り込みを1日1回、Windowsのタスクから動かす（0030）
 - `row_pics.py`: 絵のないログの行に、リンク先（Bandcamp、Apple Music、Spotifyなど）のジャケットを取ってくる
-- `cover_cache.py`: リリースと動画のカードに出すジャケットとサムネイルを、表示する大きさのWebPにしてサイトに置く（`static/img/covers/`、対応表は`data/covers.json`）。`fetch_feeds.py`のあとに動かす
+- `cover_cache.py`: リリースと動画のカードに出すジャケットとサムネイルを、表示する大きさのWebPにしてサイトに置く（`static/img/covers/`、対応表は`data/covers.json`）。ログの行のページに出すYouTubeの絵も、大きいものを置く（0051）。`fetch_feeds.py`のあとと、ログにYouTubeの動画の行を足したあとに動かす
 - `pixel_icons.py` / `hd_icons.py` / `banner.py` / `night_logos.py`: ドット絵のアイコン、ANSIのタイトル、夜のロゴを作る
 - `subset_fonts.py`: ドットフォントを升目に合わせて作り直す
 - `minitobo_art.py`: メモのページのミニとぼけがおの絵（diaryのドット絵）を、`data/minitobo.json`から表示する大きさのWebPにする（0032）

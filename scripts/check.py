@@ -81,6 +81,7 @@ REMINDERS = [
     (r"^\.github/(memo|preview)-repo/",
      "memo か tbk-preview のワークフローの元が変わった。そのリポジトリの .github/workflows/deploy.yml も同じにする"),
     (r"^data/(releases|items)\.json$", "リリースや動画が変わった。scripts/cover_cache.py を回してジャケットを置く"),
+    (r"^data/timeline\.json$", "ログの行が変わった。YouTubeの動画につなぐ行を足したなら、scripts/cover_cache.py を回して大きい絵を置く"),
     (r"^icons-src/", "アイコンの元が変わった。scripts/hd_icons.py --from-grids（または pixel_icons.py）を回す"),
     (r"^scripts/banner\.py$", "ANSI のタイトルの作り方が変わった。scripts/banner.py を回す"),
     (r"^(data/minitobo\.json|scripts/minitobo_art\.py)$", "ミニとぼけがおの絵が変わった。scripts/minitobo_art.py を回す"),

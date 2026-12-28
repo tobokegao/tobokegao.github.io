@@ -119,6 +119,9 @@ timeZone = "Asia/Tokyo"
     source = "static/img/designs"
     target = "assets/img/designs"
   [[module.mounts]]
+    source = "static/img/covers"
+    target = "assets/img/covers"
+  [[module.mounts]]
     source = "static"
     target = "static"
 
