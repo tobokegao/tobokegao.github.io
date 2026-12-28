@@ -3,7 +3,7 @@
     "date": "2027-06-26",
     "id": "20270626-c28f77",
     "kind": "live",
-    "ja": "秋葉原MOGRAで、4枚目のアルバム「Duet for One」のリリースパーティ（出張版To Be Kontinued ナードコア回）を開催予定",
+    "ja": "秋葉原MOGRAで4枚目のアルバム「Duet for One」のリリースパーティ（出張版To Be Kontinued ナードコア回）を開催予定",
     "en": "Upcoming release party for 4th album \"Duet for One\" (a traveling nerdcore edition of To Be Kontinued) at MOGRA, Akihabara",
     "source": "x",
     "links": [
@@ -22,7 +22,8 @@
         "w": 1800,
         "h": 1012
       }
-    ]
+    ],
+    "article": "20270626-duetforone-party"
   },
   {
     "date": "2027-04-25",
@@ -44,13 +45,21 @@
         "source": "niconico",
         "url": "https://www.nicovideo.jp/watch/sm47227262"
       }
+    ],
+    "article": "20270425-keygen-nfo",
+    "images": [
+      {
+        "src": "/img/news/20270425-2137172837765185888-1.webp",
+        "w": 1280,
+        "h": 720
+      }
     ]
   },
   {
     "date": "2027-04-25",
     "id": "20270425-dba401",
     "kind": "release",
-    "ja": "4枚目のアルバム「Duet for One - ひとり二人羽織」を、M3-2027春で頒布予定（Bandcampでも販売予定）",
+    "ja": "4枚目のアルバム「Duet for One - ひとり二人羽織」をM3-2027春で頒布予定（Bandcampでも販売予定）",
     "en": "Upcoming release of 4th album \"Duet for One\" at M3-2027 Spring (also coming to Bandcamp)",
     "source": "x",
     "links": [
@@ -65,7 +74,8 @@
         "w": 1800,
         "h": 1012
       }
-    ]
+    ],
+    "article": "20270425-duetforone"
   },
   {
     "date": "2026-12-30",
@@ -90,7 +100,8 @@
         "w": 1800,
         "h": 1012
       }
-    ]
+    ],
+    "article": "20261230-migara"
   },
   {
     "date": "2026-12-27",
@@ -110,7 +121,8 @@
         "source": "web",
         "url": "https://github.com/tobokegao/ToboFXRack/releases/latest"
       }
-    ]
+    ],
+    "article": "20261227-tobofxrack"
   },
   {
     "date": "2026-12-27",
@@ -128,7 +140,8 @@
         "source": "niconico",
         "url": "https://live.nicovideo.jp/watch/lv352082919"
       }
-    ]
+    ],
+    "article": "20261227-otomad-radio55"
   },
   {
     "date": "2026-12-23",
@@ -146,7 +159,8 @@
         "source": "web",
         "url": "https://note.com/tobokegao/n/nac32a9c2009f"
       }
-    ]
+    ],
+    "article": "20261223-note-aratta"
   },
   {
     "date": "2026-12-21",
@@ -164,7 +178,8 @@
         "source": "niconico",
         "url": "https://www.nicovideo.jp/watch/sm47192584"
       }
-    ]
+    ],
+    "article": "20261221-shinpai"
   },
   {
     "date": "2026-12-14",
@@ -182,7 +197,8 @@
         "source": "web",
         "url": "https://note.com/tobokegao/n/ndf821c63791d"
       }
-    ]
+    ],
+    "article": "20261214-note-claude-remote"
   },
   {
     "date": "2026-12-13",
@@ -200,7 +216,8 @@
         "source": "web",
         "url": "https://note.com/tobokegao/n/ndc372e1e61fc"
       }
-    ]
+    ],
+    "article": "20261213-note-c4p"
   },
   {
     "date": "2026-12-06",
@@ -220,7 +237,8 @@
         "source": "web",
         "url": "https://github.com/tobokegao/ToboSampler/releases/latest"
       }
-    ]
+    ],
+    "article": "20261206-tobosampler"
   },
   {
     "date": "2026-11-29",
@@ -240,7 +258,8 @@
         "source": "web",
         "url": "https://github.com/tobokegao/ToboCassetteMTR/releases/latest"
       }
-    ]
+    ],
+    "article": "20261129-tobocassettemtr"
   },
   {
     "date": "2026-11-21",
@@ -260,7 +279,8 @@
         "source": "web",
         "url": "https://github.com/tobokegao/ToboExciter/releases/latest"
       }
-    ]
+    ],
+    "article": "20261121-toboexciter"
   },
   {
     "date": "2026-11-17",
@@ -280,7 +300,8 @@
         "source": "web",
         "url": "https://github.com/tobokegao/ToboImager/releases/latest"
       }
-    ]
+    ],
+    "article": "20261117-toboimager"
   },
   {
     "date": "2026-11-14",
@@ -306,7 +327,8 @@
         "w": 1033,
         "h": 1458
       }
-    ]
+    ],
+    "article": "20261114-kuzuten"
   },
   {
     "date": "2026-10-21",
@@ -328,7 +350,8 @@
         "name": "ReaScratch特設ページ",
         "name_en": "ReaScratch page"
       }
-    ]
+    ],
+    "article": "20261021-reascratch-play"
   },
   {
     "date": "2026-10-17",
@@ -357,7 +380,8 @@
         "url": "https://github.com/tobokegao/ReaScratch/releases/latest"
       }
     ],
-    "pic": "/img/log/2026-10-17.webp"
+    "pic": "/img/log/2026-10-17.webp",
+    "article": "20261017-reascratch"
   },
   {
     "date": "2026-09-19",
