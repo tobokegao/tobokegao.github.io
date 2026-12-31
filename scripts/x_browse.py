@@ -28,8 +28,10 @@ import argparse
 import json
 import re
 import sys
+import threading
 import time
 import urllib.error
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -50,11 +52,20 @@ def ids(name: str) -> list[str]:
     return p.read_text(encoding="utf-8").split() if p.exists() else []
 
 
+READERS = 3               # an answer takes over 2 seconds, so this many are waited for at once
+_turn = threading.Lock()
+_asked = float("-inf")    # when fxtwitter was last asked
+
+
 def get(pid: str) -> dict | None:
     """The post from fxtwitter, or None when it is gone (deleted, private)."""
+    global _asked
     path = FX / f"{pid}.json"
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8")) or None
+    with _turn:   # never more than one question a second, however many are waited for
+        time.sleep(max(0.0, _asked + 1 - time.monotonic()))
+        _asked = time.monotonic()
     try:
         t = fetch(pid)
     except urllib.error.HTTPError as e:
@@ -63,7 +74,6 @@ def get(pid: str) -> dict | None:
         t = {}
     FX.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(t, ensure_ascii=False), encoding="utf-8")
-    time.sleep(1)
     return t or None
 
 
@@ -125,16 +135,18 @@ def main() -> int:
     own_ids = list(dict.fromkeys(ids("own_ids.txt") + ids("posts_ids.txt")))
     rt_ids = list(dict.fromkeys(ids("rt_ids.txt")))
     todo = [i for i in own_ids if i not in have] + [i for i in rt_ids if i not in have_src]
-    print(f"{len(own_ids)} own, {len(rt_ids)} reposts listed; reading {len(todo)} through fxtwitter")
+    new = sum(not (FX / f"{i}.json").exists() for i in todo)
+    print(f"{len(own_ids)} own, {len(rt_ids)} reposts listed; {len(todo) - new} kept from earlier runs, "
+          f"reading {new} through fxtwitter")
     got, gone = {}, []
-    for n, pid in enumerate(todo, 1):
-        t = get(pid)
-        if t:
-            got[pid] = t
-        else:
-            gone.append(pid)
-        if n % 100 == 0:
-            print(f"  {n}/{len(todo)}")
+    with ThreadPoolExecutor(READERS) as pool:
+        for n, (pid, t) in enumerate(zip(todo, pool.map(get, todo)), 1):
+            if t:
+                got[pid] = t
+            else:
+                gone.append(pid)
+            if n % 100 == 0:
+                print(f"  {n}/{len(todo)}")
 
     added = [own_post(got[i], handle) for i in own_ids if i in got]
 

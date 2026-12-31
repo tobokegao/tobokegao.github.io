@@ -142,15 +142,18 @@ def read_notes() -> list[dict]:
 
 def term_pattern(terms: list[str]) -> re.Pattern:
     """One pattern for every topic name; a name that starts or ends with a Latin letter or
-    digit must not be part of a longer word (\\b counts Japanese letters as word letters)."""
-    parts = []
+    digit must not be part of a longer word (\\b counts Japanese letters as word letters).
+    The names are grouped by their first letter, longest first in each group: at any place in
+    a text only one group is tried, which finds the same names as one long list, but faster."""
+    groups: dict[str, list[str]] = {}
     for t in sorted(terms, key=len, reverse=True):
-        p = re.escape(t)
-        if re.match(r"[a-z0-9]", t):
-            p = r"(?<![a-z0-9])" + p
-        if re.search(r"[a-z0-9]$", t):
-            p += r"(?![a-z0-9])"
-        parts.append(p)
+        end = r"(?![a-z0-9])" if re.search(r"[a-z0-9]$", t) else ""
+        groups.setdefault(t[0], []).append(re.escape(t[1:]) + end)
+    parts = []
+    for c, rest in groups.items():
+        # the letter comes first and what stands before it is looked at after (faster in re)
+        alone = f"(?<![a-z0-9]{c})" if re.match(r"[a-z0-9]", c) else ""
+        parts.append(re.escape(c) + alone + f"(?:{'|'.join(rest)})")
     return re.compile("|".join(parts))
 
 
@@ -294,10 +297,15 @@ def main() -> int:
     # Names written in a note are looked for in the text; a hashtag topic only by its tag
     # (a tag such as #music would otherwise take in every post that says "music").
     text_terms = [a for a in alias if len(a) >= 2 and a not in tag_only]
-    tag_count = collections.Counter(norm(t) for p in posts for t in p["tags"])
+    tag_count: collections.Counter[str] = collections.Counter()
+    spelling: dict[str, str] = {}   # each hashtag as it was first written: the topic's title
+    for p in posts:
+        for t in p["tags"]:
+            tag_count[norm(t)] += 1
+            spelling.setdefault(norm(t), t)
     for tag, n in tag_count.items():
         if n >= MIN_TAG and len(tag) >= 2 and tag not in alias:
-            add(next(t for p in posts for t in p["tags"] if norm(t) == tag))
+            add(spelling[tag])
 
     pattern = term_pattern(text_terms)
     months: dict[str, dict] = collections.defaultdict(lambda: {"posts": {}, "rt": {}})
