@@ -16,8 +16,11 @@ page does not show. The answer shown is still the post itself (decision 0032).
 
 It runs on this PC only, with the key in TBK_ANTHROPIC_API_KEY (never in Actions). Not in
 ANTHROPIC_API_KEY: Claude Code takes that one and would bill its own work to the key.
-Posts that already have them are skipped, so after the daily update (0030) it sends only
-the new ones.
+Posts that already have them are skipped.
+
+The few new posts of each site update do not go to the API: Claude Code reads them and
+writes the answers through merge(), following the instructions in JOBS (decision 0052).
+The API is for thousands of posts at once.
 
     python scripts/post_topics.py --estimate          # count what would be sent, and the cost
     python scripts/post_topics.py --limit 40          # try on the 40 newest posts without words

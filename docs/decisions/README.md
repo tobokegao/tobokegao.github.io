@@ -66,3 +66,4 @@
 - [0049 Tobo Exciterのデモ動画は、ファイルをサイトに置いて出す](0049-video-file-on-the-site.md)
 - [0050 Xの取り込みが止まった日は、スマホに知らせる](0050-tell-the-phone-when-x-stops.md)
 - [0051 ログの行のページのYouTubeの絵は、大きいものをサイトに置く](0051-large-youtube-pictures-on-log-pages.md)
+- [0052 新しいポストのタグは、サイトを更新するときにClaude Codeで付ける](0052-tag-posts-without-the-api.md)

@@ -1,5 +1,7 @@
 # 0045 メモのポストに、検索用の語をClaudeで付ける（組み立ての前に手元で）
 
+（日々の新しいポストについては0052で変更。APIを使わず、サイトを更新するときにClaude Codeで付ける）
+
 - **日付**: 2026-11-03
 - **決めたこと**: 自分のポストと返信の1件ずつに、検索で使われそうな語（話題、言い換え、かなと漢字の別の書き方、略した名前の正式名、関係するツールや人や作品、英語の語）をClaudeのAPIで付ける（`scripts/post_topics.py`）。語は`data/memo/topics/YYYY-MM.json`に置き、`layouts/_partials/notes-post.html`がポストの後ろに「⁂」に続けて入れる。画面には出さず（`.np__kw`）、Pagefindだけが読む。検索結果とミニとぼけがおの抜粋では、`notes.js`の`postText`が「⁂」から後ろを切る。
   - APIはこのPCでだけ動かす。鍵はPCの環境変数`TBK_ANTHROPIC_API_KEY`に置き、ActionsのSecretsには入れない。`ANTHROPIC_API_KEY`という名前にすると、Claude Codeがその鍵で動き、ふだんの作業までAPIの料金になる（2026-11-03に起きた）。

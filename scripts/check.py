@@ -95,7 +95,7 @@ REMINDERS = [
      "ジャンルのノートを足したり dbpedia = を書いたりしたなら、scripts/wiki_summaries.py も回し、出典の疑わしい要約を確かめる"),
     (r"^data/memo/(summary_own|summary_translations)\.json$",
      "手で書いた要約や訳が変わった。ページに出るのは data/memo/summaries.json なので、scripts/wiki_summaries.py を回してそちらにも写す"),
-    (r"^data/memo/posts/", "ポストが増えた。検索用の語と印を付けるなら scripts/post_topics.py と --kinds、--songs、--pics を回す（API の料金がかかる。0045）"),
+    (r"^data/memo/posts/", "ポストが増えた。サイトを更新するときに、検索用の語と印を Claude Code で付ける（API は使わない。残りは scripts/post_topics.py --estimate と、--kinds、--songs、--pics を足して数える。0052）"),
 ]
 
 
